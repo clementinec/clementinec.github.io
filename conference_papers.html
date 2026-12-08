@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.4.544">
+<meta name="generator" content="quarto-1.5.56">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>CAAD Futures 2025 -</title>
+<title>conference_papers – CAAD Futures 2025</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -82,7 +82,7 @@ ul.task-list li input[type="checkbox"] {
     <span class="navbar-title">CAAD Futures 2025</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -92,10 +92,14 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-programme" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-programme" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Programme</span>
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-programme">    
+        <li>
+    <a class="dropdown-item" href="./regular.html">
+ <span class="dropdown-text">Proceedings</span></a>
+  </li>  
         <li>
     <a class="dropdown-item" href="./conference_papers.html">
  <span class="dropdown-text">Technical Programme</span></a>
@@ -111,14 +115,10 @@ ul.task-list li input[type="checkbox"] {
     </ul>
   </li>
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-instructions" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-instructions" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Instructions</span>
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-instructions">    
-        <li>
-    <a class="dropdown-item" href="./regular.html">
- <span class="dropdown-text">Paper: Conference Proceedings</span></a>
-  </li>  
         <li>
     <a class="dropdown-item" href="./props.html">
  <span class="dropdown-text">Paper: Catalytic Interfaces</span></a>
@@ -138,7 +138,7 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Keynotes</span></a>
   </li>  
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-tickets" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-tickets" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Tickets</span>
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-tickets">    
@@ -157,7 +157,7 @@ ul.task-list li input[type="checkbox"] {
     </ul>
   </li>
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">About</span>
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-about">    
@@ -177,7 +177,7 @@ ul.task-list li input[type="checkbox"] {
   </li>
 </ul>
           </div> <!-- /navcollapse -->
-          <div class="quarto-navbar-tools">
+            <div class="quarto-navbar-tools">
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -197,10 +197,7 @@ html {
     font-size: 16px;
     -webkit-text-size-adjust: 100%;
 }
-.highlighted-bold {
-    background-color: yellow;
-    font-weight: bold;
-}
+
 body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     font-size: 1rem;
@@ -547,27 +544,43 @@ body {
     padding: 2px 6px;
     border-radius: 3px;
     margin-left: 5px;
-    cursor: help;
+    cursor: pointer;
 }
 
-/* Session badge hover tooltip */
-.session-badge[title]:hover::after {
-    content: attr(title);
-    position: absolute;
-    background: #333;
+.publication-doi {
+    display: inline-block;
+    background-color: #495057;
     color: white;
-    padding: 5px 8px;
-    border-radius: 4px;
-    font-size: 0.8rem;
+    padding: 5px 9px;
+    text-decoration: none;
     white-space: nowrap;
-    z-index: 1000;
-    margin-top: 25px;
-    margin-left: -20px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
 }
 
-.session-badge[title]:hover {
-    position: relative;
+.publication-doi:hover, .publication-doi:focus-visible {
+    color: white;
+    text-decoration: underline;
+    background-color: #B22222;
+}
+
+.publication-doi:focus-visible, .day-filter-tag:focus-visible, .filter-tag:focus-visible {
+    outline: 3px solid #B22222;
+    outline-offset: 3px;
+}
+
+.paper-row:hover .publication-doi:focus-visible {
+    outline-color: white;
+}
+
+.paper-published-title {
+    margin: 0 0 9px;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: #555;
+    overflow-wrap: anywhere;
+}
+
+.paper-row:hover .paper-published-title {
+    color: #eee;
 }
 
 /* Session filter buttons hover effect - turn red like Chinese seals */
@@ -629,43 +642,44 @@ body {
 
 <div class="container">
     <h1>Technical Programme</h1>
-    <p>This technical programme only reflects author names and abstracts from <strong>EasyChair</strong> submission records. 
-Edits to authorship/abstract made in camera-ready submission will be reflected in conference proceedings. <em>Paper-specific DOIs will remain pending until author release forms are signed and processed onsite during the conference.</em></p>
-    <div style="margin-bottom: 20px;">
-    <a href="https://doi.org/10.25442/hku.29265815" target="_blank" style="display: inline-block; padding: 12px 24px; background-color: #B22222; color: white; text-decoration: none; border-radius: 4px; margin-right: 10px; font-weight: 600;">Conference Proceedings Volume I</a>
-    <a href="https://doi.org/10.25442/hku.29364860" target="_blank" style="display: inline-block; padding: 12px 24px; background-color: #B22222; color: white; text-decoration: none; border-radius: 4px; font-weight: 600;">Conference Proceedings Volume II</a>
+    <p>Explore the published conference papers in the Springer proceedings and the HKU companion volumes. Each of the <strong>87 programme entries</strong> below links to its publication DOI: 31 Springer chapters and 56 HKU contributions.</p>
+    <div class="publication-actions" aria-label="Conference proceedings">
+        <a class="publication-link primary" href="https://doi.org/10.1007/978-3-032-39685-3">Springer Proceedings · Open Access</a>
+        <a class="publication-link secondary" href="https://doi.org/10.25442/hku.29265815">HKU Companion Proceedings · Volume I</a>
+        <a class="publication-link secondary" href="https://doi.org/10.25442/hku.29364860">HKU Companion Proceedings · Volume II</a>
     </div>
+    <p>This is the archived programme for 2–4 July 2025. Programme titles and author lists reflect the original submissions; the linked publications contain the final versions. Substantially revised titles are noted below.</p>
     
     <div class="day-filters">
-        <div class="day-filter-tag all active" data-day="all">ALL DAYS</div>
-        <div class="day-filter-tag" data-day="2025-07-02">2025-07-02</div>
-        <div class="day-filter-tag" data-day="2025-07-03">2025-07-03</div>
-        <div class="day-filter-tag" data-day="2025-07-04">2025-07-04</div>
+        <button type="button" class="day-filter-tag all active" data-day="all" aria-pressed="true">ALL DAYS</button>
+        <button type="button" class="day-filter-tag" data-day="2025-07-02" aria-pressed="false">2025-07-02</button>
+        <button type="button" class="day-filter-tag" data-day="2025-07-03" aria-pressed="false">2025-07-03</button>
+        <button type="button" class="day-filter-tag" data-day="2025-07-04" aria-pressed="false">2025-07-04</button>
     </div>
 
 
     <div class="filters">
-        <div class="filter-tag all active" data-topic="all">ALL TOPICS</div>
-        <div class="filter-tag ai-for-design-evaluation" data-topic="AI FOR DESIGN EVALUATION" style="background-color: #B4B4B4; color: black;">AI FOR DESIGN EVALUATION</div>
-        <div class="filter-tag architectural-computing--reasoning" data-topic="ARCHITECTURAL COMPUTING &amp; REASONING" style="background-color: #B8B8B8; color: black;">ARCHITECTURAL COMPUTING &amp; REASONING</div>
-        <div class="filter-tag augmenting--advancing-design" data-topic="AUGMENTING &amp; ADVANCING DESIGN" style="background-color: #BBBBBB; color: black;">AUGMENTING &amp; ADVANCING DESIGN</div>
-        <div class="filter-tag augmenting-design-generation" data-topic="AUGMENTING DESIGN GENERATION" style="background-color: #BFBFBF; color: black;">AUGMENTING DESIGN GENERATION</div>
-        <div class="filter-tag building-architectural-insights" data-topic="BUILDING ARCHITECTURAL INSIGHTS" style="background-color: #C2C2C2; color: black;">BUILDING ARCHITECTURAL INSIGHTS</div>
-        <div class="filter-tag catalytic-interface" data-topic="CATALYTIC INTERFACE" style="background-color: #C6C6C6; color: black;">CATALYTIC INTERFACE</div>
-        <div class="filter-tag community--collective-intelligence" data-topic="COMMUNITY &amp; COLLECTIVE INTELLIGENCE" style="background-color: #C9C9C9; color: black;">COMMUNITY &amp; COLLECTIVE INTELLIGENCE</div>
-        <div class="filter-tag evaluating--expanding-ai" data-topic="EVALUATING &amp; EXPANDING AI" style="background-color: #CDCDCD; color: black;">EVALUATING &amp; EXPANDING AI</div>
-        <div class="filter-tag generating-building-layout" data-topic="GENERATING BUILDING LAYOUT" style="background-color: #D0D0D0; color: black;">GENERATING BUILDING LAYOUT</div>
-        <div class="filter-tag immersive-learning--design" data-topic="IMMERSIVE LEARNING &amp; DESIGN" style="background-color: #D4D4D4; color: black;">IMMERSIVE LEARNING &amp; DESIGN</div>
-        <div class="filter-tag intelligent-robotic-assembly" data-topic="INTELLIGENT ROBOTIC ASSEMBLY" style="background-color: #D7D7D7; color: black;">INTELLIGENT ROBOTIC ASSEMBLY</div>
-        <div class="filter-tag intelligent-robotics--layout-planning" data-topic="INTELLIGENT ROBOTICS &amp; LAYOUT PLANNING" style="background-color: #DBDBDB; color: black;">INTELLIGENT ROBOTICS &amp; LAYOUT PLANNING</div>
-        <div class="filter-tag morphology-across-scales" data-topic="MORPHOLOGY ACROSS SCALES" style="background-color: #DEDEDE; color: black;">MORPHOLOGY ACROSS SCALES</div>
-        <div class="filter-tag prompting-architecture" data-topic="PROMPTING ARCHITECTURE" style="background-color: #E2E2E2; color: black;">PROMPTING ARCHITECTURE</div>
-        <div class="filter-tag structural-fabrication--material-logic" data-topic="STRUCTURAL, FABRICATION &amp; MATERIAL LOGIC" style="background-color: #E5E5E5; color: black;">STRUCTURAL, FABRICATION &amp; MATERIAL LOGIC</div>
-        <div class="filter-tag sustainable-building-design-processes" data-topic="SUSTAINABLE BUILDING DESIGN PROCESSES" style="background-color: #E9E9E9; color: black;">SUSTAINABLE BUILDING DESIGN PROCESSES</div>
-        <div class="filter-tag urban-infrastructure--environmental-systems" data-topic="URBAN INFRASTRUCTURE &amp; ENVIRONMENTAL SYSTEMS" style="background-color: #ECECEC; color: black;">URBAN INFRASTRUCTURE &amp; ENVIRONMENTAL SYSTEMS</div>
-        <div class="filter-tag urban-perceptions--patterns" data-topic="URBAN PERCEPTIONS &amp; PATTERNS" style="background-color: #F0F0F0; color: black;">URBAN PERCEPTIONS &amp; PATTERNS</div>
-        <div class="filter-tag urban-perceptions--patterns-i" data-topic="URBAN PERCEPTIONS &amp; PATTERNS I" style="background-color: #B4B4B4; color: black;">URBAN PERCEPTIONS &amp; PATTERNS I</div>
-        <div class="filter-tag urban-perceptions--patterns-ii" data-topic="URBAN PERCEPTIONS &amp; PATTERNS II" style="background-color: #B8B8B8; color: black;">URBAN PERCEPTIONS &amp; PATTERNS II</div>
+        <button type="button" class="filter-tag all active" data-topic="all" aria-pressed="true">ALL TOPICS</button>
+        <button type="button" class="filter-tag ai-for-design-evaluation" data-topic="AI FOR DESIGN EVALUATION" aria-pressed="false" style="background-color: #B4B4B4; color: black;">AI FOR DESIGN EVALUATION</button>
+        <button type="button" class="filter-tag architectural-computing--reasoning" data-topic="ARCHITECTURAL COMPUTING &amp; REASONING" aria-pressed="false" style="background-color: #B8B8B8; color: black;">ARCHITECTURAL COMPUTING &amp; REASONING</button>
+        <button type="button" class="filter-tag augmenting--advancing-design" data-topic="AUGMENTING &amp; ADVANCING DESIGN" aria-pressed="false" style="background-color: #BBBBBB; color: black;">AUGMENTING &amp; ADVANCING DESIGN</button>
+        <button type="button" class="filter-tag augmenting-design-generation" data-topic="AUGMENTING DESIGN GENERATION" aria-pressed="false" style="background-color: #BFBFBF; color: black;">AUGMENTING DESIGN GENERATION</button>
+        <button type="button" class="filter-tag building-architectural-insights" data-topic="BUILDING ARCHITECTURAL INSIGHTS" aria-pressed="false" style="background-color: #C2C2C2; color: black;">BUILDING ARCHITECTURAL INSIGHTS</button>
+        <button type="button" class="filter-tag catalytic-interface" data-topic="CATALYTIC INTERFACE" aria-pressed="false" style="background-color: #C6C6C6; color: black;">CATALYTIC INTERFACE</button>
+        <button type="button" class="filter-tag community--collective-intelligence" data-topic="COMMUNITY &amp; COLLECTIVE INTELLIGENCE" aria-pressed="false" style="background-color: #C9C9C9; color: black;">COMMUNITY &amp; COLLECTIVE INTELLIGENCE</button>
+        <button type="button" class="filter-tag evaluating--expanding-ai" data-topic="EVALUATING &amp; EXPANDING AI" aria-pressed="false" style="background-color: #CDCDCD; color: black;">EVALUATING &amp; EXPANDING AI</button>
+        <button type="button" class="filter-tag generating-building-layout" data-topic="GENERATING BUILDING LAYOUT" aria-pressed="false" style="background-color: #D0D0D0; color: black;">GENERATING BUILDING LAYOUT</button>
+        <button type="button" class="filter-tag immersive-learning--design" data-topic="IMMERSIVE LEARNING &amp; DESIGN" aria-pressed="false" style="background-color: #D4D4D4; color: black;">IMMERSIVE LEARNING &amp; DESIGN</button>
+        <button type="button" class="filter-tag intelligent-robotic-assembly" data-topic="INTELLIGENT ROBOTIC ASSEMBLY" aria-pressed="false" style="background-color: #D7D7D7; color: black;">INTELLIGENT ROBOTIC ASSEMBLY</button>
+        <button type="button" class="filter-tag intelligent-robotics--layout-planning" data-topic="INTELLIGENT ROBOTICS &amp; LAYOUT PLANNING" aria-pressed="false" style="background-color: #DBDBDB; color: black;">INTELLIGENT ROBOTICS &amp; LAYOUT PLANNING</button>
+        <button type="button" class="filter-tag morphology-across-scales" data-topic="MORPHOLOGY ACROSS SCALES" aria-pressed="false" style="background-color: #DEDEDE; color: black;">MORPHOLOGY ACROSS SCALES</button>
+        <button type="button" class="filter-tag prompting-architecture" data-topic="PROMPTING ARCHITECTURE" aria-pressed="false" style="background-color: #E2E2E2; color: black;">PROMPTING ARCHITECTURE</button>
+        <button type="button" class="filter-tag structural-fabrication--material-logic" data-topic="STRUCTURAL, FABRICATION &amp; MATERIAL LOGIC" aria-pressed="false" style="background-color: #E5E5E5; color: black;">STRUCTURAL, FABRICATION &amp; MATERIAL LOGIC</button>
+        <button type="button" class="filter-tag sustainable-building-design-processes" data-topic="SUSTAINABLE BUILDING DESIGN PROCESSES" aria-pressed="false" style="background-color: #E9E9E9; color: black;">SUSTAINABLE BUILDING DESIGN PROCESSES</button>
+        <button type="button" class="filter-tag urban-infrastructure--environmental-systems" data-topic="URBAN INFRASTRUCTURE &amp; ENVIRONMENTAL SYSTEMS" aria-pressed="false" style="background-color: #ECECEC; color: black;">URBAN INFRASTRUCTURE &amp; ENVIRONMENTAL SYSTEMS</button>
+        <button type="button" class="filter-tag urban-perceptions--patterns" data-topic="URBAN PERCEPTIONS &amp; PATTERNS" aria-pressed="false" style="background-color: #F0F0F0; color: black;">URBAN PERCEPTIONS &amp; PATTERNS</button>
+        <button type="button" class="filter-tag urban-perceptions--patterns-i" data-topic="URBAN PERCEPTIONS &amp; PATTERNS I" aria-pressed="false" style="background-color: #B4B4B4; color: black;">URBAN PERCEPTIONS &amp; PATTERNS I</button>
+        <button type="button" class="filter-tag urban-perceptions--patterns-ii" data-topic="URBAN PERCEPTIONS &amp; PATTERNS II" aria-pressed="false" style="background-color: #B8B8B8; color: black;">URBAN PERCEPTIONS &amp; PATTERNS II</button>
     </div>
 
 
@@ -683,7 +697,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Yufan Meng, Yetong Huang, Zhenyu Wang and Fang Zheng</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #787878; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_13" aria-label="Springer DOI for paper 126: Stepwise Generation Method for Competition-Level Floor Plans of Medium and Large-Scale Gymnasiums Based on Rule Constraints and Diffusion Models">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 14:20 - 14:35</span>
@@ -695,7 +709,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Martin Bielik, Milan Valasek, Luyang Zhang and Sven Schneider</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #787878; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_14" aria-label="Springer DOI for paper 134: Floor Plan Affordance Prediction is the Floor Plan Layout Determined by Its Outline or the Architect?">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 14:35 - 14:50</span>
@@ -707,7 +721,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Martin Bielik, Sven Schneider, Luyang Zhang and Milan Valasek</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #787878; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_15" aria-label="Springer DOI for paper 135: Bridging the Gap Enhancing AI-Generated Floor Plans with Multi-Modal Data Integration">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 14:50 - 15:05</span>
@@ -719,7 +733,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Sivan Grodsky, Alex Nguyen, Panos Chatzitsakyris, Danut Bidasca, Thanasis Farangas, Andrew Vande Moere and Davide Schaumann</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #787878; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_26" aria-label="Springer DOI for paper 151: Generating Open Office Layouts Using Flexible Architectural Components">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 15:05 - 15:20</span>
@@ -741,7 +755,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Kifah Alhazzaa and Wei Yan</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #424242; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_1" aria-label="Springer DOI for paper 33: Transforming Architectural Education: The Impact of VR and AR on Understanding Building Energy Efficiency">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 15:40 - 15:55</span>
@@ -753,7 +767,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Tina Behrouz, Halil Erhan and Elif Sezen Yagmur Kilimci</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #424242; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_30" aria-label="Springer DOI for paper 426: Evaluating Augmented Reality as a Tool for Democratizing Built Environment Design">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 15:55 - 16:10</span>
@@ -763,9 +777,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">OPEN-SOURCE APPROACHES TO INTEGRATING ADVANCED ROBOTIC SYSTEMS IN SUSTAINABLE DESIGN
 </div>
+                    <div class="paper-published-title">Published as: Open-Source Approaches to Integrating Advanced Robotic Systems in Architecture</div>
                     <div class="paper-meta">
                         <div class="author-tag">Celso Urroz and Shermeen Yousif</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #424242; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_27" aria-label="Springer DOI for paper 196: Open-Source Approaches to Integrating Advanced Robotic Systems in Architecture">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 16:10 - 16:25</span>
@@ -785,9 +800,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">URBAN VISUAL HETEROGENEITY: AN INTELLIGENT APPROACH TO EXAMINING TRAVEL PREFERENCES IN NANJING
 </div>
+                    <div class="paper-published-title">Published as: Heterogeneity in Travel Preferences Between Residents and Tourists: Evidence from Social Media and Street View Imagery</div>
                     <div class="paper-meta">
                         <div class="author-tag">Zhixian Li</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #4C4C4C; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_20" aria-label="Springer DOI for paper 50: Heterogeneity in Travel Preferences Between Residents and Tourists: Evidence from Social Media and Street View Imagery">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:55 - 14:40</span>
@@ -797,9 +813,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">REVEALING THE RELATIONSHIP BETWEEN SITE PLANNING STRATEGIES AND SENTIMENT THROUGH DEEP LEARNING: ENHANCING DATA-DRIVEN ARCHITECTURAL DESIGN STRATEGIES
 </div>
+                    <div class="paper-published-title">Published as: Emotional Responses to Site Planning Layouts: A Data-Driven Analysis Using Deep Learning</div>
                     <div class="paper-meta">
                         <div class="author-tag">Qian Cao, Weijing Wang and Rudi Stouffs</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #4C4C4C; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_28" aria-label="Springer DOI for paper 198: Emotional Responses to Site Planning Layouts: A Data-Driven Analysis Using Deep Learning">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 14:10 - 14:25</span>
@@ -809,9 +826,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">HOW CHINESE IS CHINATOWN: MEASURING THE RELATIONSHIP BETWEEN GEOGRAPHIC AUTHENTICITY PERCEPTION AND STREETSCAPE FEATURES THROUGH MACHINE LEARNING
 </div>
+                    <div class="paper-published-title">Published as: Exploring the Relationship Between Perceived Geographic Authenticity and Streetscape Features Using Machine Learning</div>
                     <div class="paper-meta">
                         <div class="author-tag">Zixi Zhang, Wenjing Li and Waishan Qiu</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #4C4C4C; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_24" aria-label="Springer DOI for paper 250: Exploring the Relationship Between Perceived Geographic Authenticity and Streetscape Features Using Machine Learning">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 14:25 - 14:40</span>
@@ -831,9 +849,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">ROBOTIC FABRICATION AND IN-SITU 3D PRINTING FOR A NATURAL TIMBER-BAMBOO STRUCTURE
 </div>
+                    <div class="paper-published-title">Published as: Robotic Fabrication and Conformal 3D Printing for a Hybrid Natural Timber-Bamboo Structure</div>
                     <div class="paper-meta">
                         <div class="author-tag">Xinyue Xia, Haojie Fan, Shunuo Li, Huangyan Zheng, Haoyi Xu and Sining Wang</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #404040; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_4" aria-label="Springer DOI for paper 132: Robotic Fabrication and Conformal 3D Printing for a Hybrid Natural Timber-Bamboo Structure">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 16:45 - 17:00</span>
@@ -845,7 +864,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Ariel Yakobi, Eran Sharon and Arielle Blonder</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #404040; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_8" aria-label="Springer DOI for paper 193: Investigating Self-shaping Fibre Composites: Tunning Curing Parameters to Optimize Resulting Curvature">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 17:00 - 17:15</span>
@@ -857,7 +876,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Mahdi Jandaghimeibodi, Mostafa Hosseini Vajari, Morteza Behzadnasab and Soheil Dariushi</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #404040; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_5" aria-label="Springer DOI for paper 386: Predicting Stress-Strain Characteristics of 3D Printed BCC Lattice Structures with Variable Grid Gradation Using Neural Networks">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 17:15 - 17:30</span>
@@ -869,7 +888,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Juan Jose Castellon</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #404040; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_16" aria-label="Springer DOI for paper 178: CNT Fiber-Woven Prototypes: Zero Weight, Infinite Span">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 17:30 - 17:45</span>
@@ -889,9 +908,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">DESIGN VALIDATION FOR ROBOTIC FABRICATION: A MULTI-STAGE FRAMEWORK FOR COMPLEX AND NON-REPETITIVE PROCESSES 
 </div>
+                    <div class="paper-published-title">Published as: Design Validation and Conflict Resolution for Robotic Fabrication: A Multi-stage Framework for Complex and Non-repetitive Processes</div>
                     <div class="paper-meta">
                         <div class="author-tag">Pok Yin Victor Leung and Yijiang Huang</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #4A4A4A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_9" aria-label="Springer DOI for paper 238: Design Validation and Conflict Resolution for Robotic Fabrication: A Multi-stage Framework for Complex and Non-repetitive Processes">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 11:25 - 11:40</span>
@@ -901,9 +921,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">TPACS: PHYGITAL-AIDED CONSTRUCTION SYSTEM BASED ON MODULAR CUSTOMIZABLE TIMBER FABRICATION
 </div>
+                    <div class="paper-published-title">Published as: PACS: Phygital-Aided Construction System Based on Modular Customizable Timber Fabrication</div>
                     <div class="paper-meta">
                         <div class="author-tag">Yuhong Wu and Tiantian Lo</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #4A4A4A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_29" aria-label="Springer DOI for paper 349: PACS: Phygital-Aided Construction System Based on Modular Customizable Timber Fabrication">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 11:40 - 11:55</span>
@@ -915,7 +936,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Ali Farajmandi and Negar Kalantar</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #4A4A4A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_2" aria-label="Springer DOI for paper 36: Parametric Biomimicry: Translating Spiral Seashell Formation into Robotic 3D Printing">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 11:55 - 12:10</span>
@@ -934,10 +955,9 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-id">329</div>
                 <div class="paper-content">
                     <div class="paper-title">A GRAPH-BASED PREDICTION MODEL FOR SUSTAINABLE URBAN RENEWAL: INTEGRATING GRAPH CONVOLUTIONAL NETWORKS FOR CONCRETE RECYCLING POTENTIAL EVALUATION</div>
-                    <strong class="highlighted-bold">Note: Paper Title and Number has been corrected as of 11:25AM, July 3rd, 2025 HKT</strong>
                     <div class="paper-meta">
                         <div class="author-tag">Haoyang He, Han Li, Wanyu Pei, Shuyang Li and Rudi Stouffs</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #545454; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_11" aria-label="Springer DOI for paper 329: A Graph-Based Prediction Model for Sustainable Urban Renewal: Integrating Graph Convolutional Networks for Concrete Recycling Potential Evaluation">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 10:35 - 10:50</span>
@@ -947,9 +967,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">SHADOW-BASED PATH DETECTION IN RAPIDLY EXPANDING URBAN AREAS: UTILIZING SHADOW DETECTION AND GRAPH-BASED VECTORIZATION TO UNCOVER INFORMAL ROAD NETWORKS IN HIGH-DENSITY SLUM AREAS
 </div>
+                    <div class="paper-published-title">Published as: Shadow-Based Path Detection in Informal Settlements Utilizing Shadow Detection and Graph-Based Vectorization to Uncover Informal Road Networks in High-Density Slum Areas</div>
                     <div class="paper-meta">
                         <div class="author-tag">Sevan Mohammadpour, Angelos Chronis, Oana Taut, Erfan Rezaei Azari, Cheng Hen Chen and Joshua Oates</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #545454; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_7" aria-label="Springer DOI for paper 55: Shadow-Based Path Detection in Informal Settlements Utilizing Shadow Detection and Graph-Based Vectorization to Uncover Informal Road Networks in High-Density Slum Areas">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 10:50 - 11:05</span>
@@ -958,11 +979,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-id">148</div>
                 <div class="paper-content">
                     <div class="paper-title">AN URBAN MORPHOLOGY ANALYSIS FRAMEWORK FOR SYNERGISTIC IMPROVEMENT OF MULTIPLE PERFORMANCE OBJECTIVES: EXEMPLIFIED BY OUTDOOR THERMAL COMFORT AND BUILDING ENERGY EFFICIENCY</div>
-                    <strong class="highlighted-bold">Note: Paper Title and Number has been corrected as of 11:25AM, July 3rd, 2025 HKT</strong>
+                    <div class="paper-published-title">Published as: An Analytical Framework for Urban Morphology to Synergistically Enhance Outdoor Thermal Comfort and Building Energy Efficiency</div>
                     <div class="paper-meta">
                         <div class="author-tag">Minghao Wang, Chi Zhang and Yuchen Qin</div>
-                        
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #545454; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_21" aria-label="Springer DOI for paper 148: An Analytical Framework for Urban Morphology to Synergistically Enhance Outdoor Thermal Comfort and Building Energy Efficiency">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 11:05 - 11:20</span>
@@ -972,9 +992,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">DIGITAL DESIGN SUPPORT FOR UAV DELIVERY NOISE REDUCTION STRATEGIES IN HIGH DENSITY URBAN ENVIRONMENTS
 </div>
+                    <div class="paper-published-title">Published as: Computational Optimization of UAV Noise Reduction Strategies in High-Density Urban Logistics</div>
                     <div class="paper-meta">
                         <div class="author-tag">Le Zhao, Thomas Fischer, Wowei Zhang and Christiane Herr</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #545454; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_10" aria-label="Springer DOI for paper 262: Computational Optimization of UAV Noise Reduction Strategies in High-Density Urban Logistics">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 11:20 - 11:35</span>
@@ -996,7 +1017,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Yanran Shan and Kam-Ming Mark Tam</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5E5E5E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_22" aria-label="Springer DOI for paper 210: Discovering Pareto-Efficient Urban Networks Through Shape Grammar, Multi-Objective Optimisation and Machine Learning">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 15:05 – 15:20 </span>
@@ -1008,7 +1029,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Xinru Li and Kam-Ming Mark Tam</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5E5E5E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_19" aria-label="Springer DOI for paper 440: Encoding Performance in Digital Weave Design Using AI and Optimisation">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 15:20 – 15:35</span>
@@ -1020,7 +1041,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Chen-An Lee and June-Hao Hou</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5E5E5E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_31" aria-label="Springer DOI for paper 431: Improving Architectural Form Classification Through Salingaros’ Metrics and Topological Data Analysis">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 15:35 – 15:50</span>
@@ -1032,7 +1053,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Michael Dieffenthaller, Hallie Fischman, Christine Angelini and Karla Saldana Ochoa</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5E5E5E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_25" aria-label="Springer DOI for paper 314: Generative Design for Coastal Resilience: A Computational Approach to Living Shorelines">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 15:50 – 16:05</span>
@@ -1052,9 +1073,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">INTERACTIVE BIM MODELLING ASSISTANT WITH MULTI-AGENT LLM
 </div>
+                    <div class="paper-published-title">Published as: BIM Modelling Assistant with Multi-Agent LLM for Localization and Compliance</div>
                     <div class="paper-meta">
                         <div class="author-tag">Chao Tang, Kam-Ming Mark Tam and Christiane Margerita Herr</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #686868; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_6" aria-label="Springer DOI for paper 444: BIM Modelling Assistant with Multi-Agent LLM for Localization and Compliance">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 10:35 - 10:50</span>
@@ -1066,7 +1088,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Zixi Zhang, Wenshuo Zhang and Runjia Tian</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #686868; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_12" aria-label="Springer DOI for paper 403: Text-to-Siheyuan LLM-Based Multi-agent Procedural Generation System of Vernacular Architecture in Beijing">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 10:50 - 11:05</span>
@@ -1078,7 +1100,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Nils Opgenorth, Zhenxiang Huang, Jonas Maria Mertens, Hans Jakob Wagner and Achim Menges</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #686868; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_18" aria-label="Springer DOI for paper 253: Prompt-To-Production: AI-Driven Design and Robotic Fabrication for Rapidly Reconfigurable Circular Timber Assemblies">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 11:05 - 11:20</span>
@@ -1100,7 +1122,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Quan Zhou, Yize Li, Zejian Li and Immanuel Koh</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #727272; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_3" aria-label="Springer DOI for paper 114: ConStructGNN: A Graph Neural Network Framework for Adaptive 3D Architectural Layout">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 13:45 - 14:00</span>
@@ -1112,7 +1134,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Marija Mateljan, Seyran Khademi and Georg Vrachliotis</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #727272; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_17" aria-label="Springer DOI for paper 231: Reading Between the Lines: Bridging AI and Architectural Knowledge in Floorplan Understanding">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 14:00 - 14:15</span>
@@ -1124,7 +1146,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Hayri Dortdivanlioglu</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #727272; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.1007/978-3-032-39685-3_23" aria-label="Springer DOI for paper 230: Computing Beyond the Vitruvian Canon: Ambiguity as a Catalyst in Computational Design Theory">Springer DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 14:15 - 14:30</span>
@@ -1146,7 +1168,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Yanting Shen, Mengqing Yu, Chenyu Huang and Jiawei Yao</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #4A4A4A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29348945" aria-label="HKU DOI for paper 5: Superiority of High-Dimensional Latent Variable Representation in Urban Spatial Structure: Evidence from an Urban Climate Study">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:10 - 13:20</span>
@@ -1156,9 +1178,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">BOUNDARY VITALITY: ANALYZING URBAN PUBLIC PERCEPTION OF SPATIAL AND VISUAL ELEMENTS IN MANHATTAN
 </div>
+                    <div class="paper-published-title">Published as: Beyond Border Vacuums: A Machine Learning Critique of Park Boundary Vitality in Manhattan’s Contrasting Morphologies</div>
                     <div class="paper-meta">
                         <div class="author-tag">Yutong Wu, Jiani Du, Zhao Zhang and Han Tu</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #4A4A4A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350301" aria-label="HKU DOI for paper 46: Beyond Border Vacuums: A Machine Learning Critique of Park Boundary Vitality in Manhattan’s Contrasting Morphologies">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:20 - 13:30</span>
@@ -1170,7 +1193,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Cem Ataman, Simon Perrault and Bige Tuncer</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #4A4A4A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365973" aria-label="HKU DOI for paper 240: Enhancing End-to-End Processing, Analysis, and Visualisation of Citizen Participation Data in Urban Design and Planning">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:30 - 13:40</span>
@@ -1180,9 +1203,10 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                 <div class="paper-content">
                     <div class="paper-title">DEEP PERCEPTUAL URBAN FORM
 </div>
+                    <div class="paper-published-title">Published as: Perceptual Urban Form</div>
                     <div class="paper-meta">
                         <div class="author-tag">Chee Meng Chan and Frederick Kim</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #4A4A4A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365799" aria-label="HKU DOI for paper 453: Perceptual Urban Form">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:40 - 13:50</span>
@@ -1204,7 +1228,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Chuheng Tan, Shaopo Huang, Haipeng Zhong and Quan Zhou</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #545454; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365301" aria-label="HKU DOI for paper 299: Computing Urban Tissue: Landslide Mitigation Strategy of Urban Infrastructure Design">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 12:45 - 12:55</span>
@@ -1216,7 +1240,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Frederick Peter Ortner, Sezgi Yalcinkaya Hamarat, Chewon Han, Simon Perrault, Mei Chee Tan, Wei Lek Kwan, Kai Zheng and Praveen Govindarajan</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #545454; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365262" aria-label="HKU DOI for paper 278: Sustainable Social Building Assistant (SSoBA): Transforming Energy Use via Digital Twins, Environmental Sensing and Occupant Behaviour Change">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 12:55 - 13:05</span>
@@ -1228,7 +1252,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Hang Xu, Chengxuan Li, Timur Dogan and Patrick Kastner</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #545454; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349755" aria-label="HKU DOI for paper 29: Understand Urban Building Energy Consumption with Explainable Machine Learning Approaches">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:05 - 13:15</span>
@@ -1240,7 +1264,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Xiaoxin Lu, Hanzhe Bao and Tiantian Lo</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #545454; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350076" aria-label="HKU DOI for paper 121: Enhancing Urban Vitality through Interactive XR Installations: Fostering Engagement and Environmental Awareness">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:15 - 13:25</span>
@@ -1252,7 +1276,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Yiming Liu and Christiane M. Herr</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #545454; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349107" aria-label="HKU DOI for paper 71: Performance-based Urban Environmental Restoration: A Multi-Layered Cellular Automata Model for Ecological Design Simulation in High-Density Cities">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:25 - 13:35</span>
@@ -1274,7 +1298,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Xuyou Yang and Immanuel Koh</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5E5E5E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349782" aria-label="HKU DOI for paper 80: AI2D-Architecture: a Benchmark for Evaluating Multimodal Large Language Models in Architecture">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:10 - 12:20 </span>
@@ -1286,7 +1310,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Guy Austern, Moria Schwarz and Boaz Sternfeld</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5E5E5E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350238" aria-label="HKU DOI for paper 145: Comparing different Building representations for readability by Large Language Models">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:20 - 12:30</span>
@@ -1298,7 +1322,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Tinghao Feng, Yulu Zhang, Xinhui Xu, Zhengcheng He, Wenjing Li and Philip F. Yuan</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5E5E5E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349179" aria-label="HKU DOI for paper 19: Integrating Regulatory Compliance In AI-Assisted Architectural Design">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:30 - 12:40</span>
@@ -1311,7 +1335,7 @@ Edits to authorship/abstract made in camera-ready submission will be reflected i
                     <div class="paper-meta">
                         <div class="author-tag">Matthias Hornung, Markus Renner, Diellza Elshani, Mathias
 Niepert and Thomas Wortmann</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5E5E5E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365832" aria-label="HKU DOI for paper 457: Augmenting IFC-Based BIM Models for Graph Neural Network Training of Non-Orthogonal Spatial Typologies: A Context-Informed Design Methodology">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:40 - 12:50</span>
@@ -1331,9 +1355,10 @@ Niepert and Thomas Wortmann</div>
                 <div class="paper-content">
                     <div class="paper-title">REC-ARCH: A CASE STUDY RECOMMENDER SYSTEM FOR ARCHITECTS USING VISION AND LANGUAGE MODELS
 </div>
+                    <div class="paper-published-title">Published as: ArchSeek: Retrieving Architectural Case Studies Using Vision-Language Models</div>
                     <div class="paper-meta">
                         <div class="author-tag">Danrui Li, Yichao Shi, Yaluo Wang, Ziying Shi and Mubbasir Kapadia</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #686868; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350997" aria-label="HKU DOI for paper 169: ArchSeek: Retrieving Architectural Case Studies Using Vision-Language Models">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:10 - 13:20</span>
@@ -1343,9 +1368,10 @@ Niepert and Thomas Wortmann</div>
                 <div class="paper-content">
                     <div class="paper-title">COLLABORATIVE, CONVERSATIONAL ARCHITECTURAL DESIGN PROCESS BETWEEN HUMAN DESIGNERS AND MULTIMODAL AI AGENTS FOR EARLY-STAGE DESIGN EXPLORATION
 </div>
+                    <div class="paper-published-title">Published as: Collaborative, Conversational Architectural Design Process between Human Designers and Multimodal Agentic AIs for Early-stage Design Exploration</div>
                     <div class="paper-meta">
                         <div class="author-tag">Lok Hang Cheung, Likai Wang and Juan Carlos Dall'Asta</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #686868; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349989" aria-label="HKU DOI for paper 41: Collaborative, Conversational Architectural Design Process between Human Designers and Multimodal Agentic AIs for Early-stage Design Exploration">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:20 - 13:30</span>
@@ -1357,7 +1383,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Jiaxiang Luo and Tian Tian Lo</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #686868; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365007" aria-label="HKU DOI for paper 255: Two-Way Interventive Design and Manufacturing: Real-time design and materiality visualization through mixed reality systems based on hand tracking">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:30 - 13:40</span>
@@ -1367,9 +1393,10 @@ Niepert and Thomas Wortmann</div>
                 <div class="paper-content">
                     <div class="paper-title">MORPHOLOGICAL SECTIONS THROUGH LATENT SPACE
 </div>
+                    <div class="paper-published-title">Published as: Morphological Sections Through Latent Space: Towards an attribute centric approach to generative floor plandesign exploration</div>
                     <div class="paper-meta">
                         <div class="author-tag">Xin Wang and Sam Joyce</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #686868; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29377568" aria-label="HKU DOI for paper 217: Morphological Sections Through Latent Space: Towards an attribute centric approach to generative floor plandesign exploration">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:40 - 13:50</span>
@@ -1379,9 +1406,10 @@ Niepert and Thomas Wortmann</div>
                 <div class="paper-content">
                     <div class="paper-title">INTEGRATING AI TOOLS AND METHODS IN THE DESIGN PROCESS
 </div>
+                    <div class="paper-published-title">Published as: Beyond LLMs: Integrating AI Tools and Methods in theDesign Process</div>
                     <div class="paper-meta">
                         <div class="author-tag">Jaechang Ko, Sora Key and Mark Clayton</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #686868; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350049" aria-label="HKU DOI for paper 141: Beyond LLMs: Integrating AI Tools and Methods in theDesign Process">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:50 - 14:00</span>
@@ -1401,9 +1429,10 @@ Niepert and Thomas Wortmann</div>
                 <div class="paper-content">
                     <div class="paper-title">QUANTIFABLE AND UNQUANTIFABLE MACHINE LEARNING MODEL OR ARCHITECTURAL PREFERENCE PREDICTION BASED ON MBTI
 </div>
+                    <div class="paper-published-title">Published as: Architectural Preference Prediction Based on MBTI</div>
                     <div class="paper-meta">
                         <div class="author-tag">Xinhui Xu, Yulu Zhang, Wenxuan Wang, Tinghao Feng and Philip F. Yuan</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #727272; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350163" aria-label="HKU DOI for paper 45: Architectural Preference Prediction Based on MBTI">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 12:45 - 12:55</span>
@@ -1413,9 +1442,10 @@ Niepert and Thomas Wortmann</div>
                 <div class="paper-content">
                     <div class="paper-title">QUANTIFYING ARCHITECTURAL EXPERIENCE USING VLMS: DOES AI DREAM OF RENDERED SPACES?
 </div>
+                    <div class="paper-published-title">Published as: Quantifying Architectural Experience Using Visual Language Models: Does AI Dream of Rendered Spaces?</div>
                     <div class="paper-meta">
                         <div class="author-tag">Gal Guz, Nickolas Martelaro, Gerhard Schubert and Jonathan Dortheimer</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #727272; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350478" aria-label="HKU DOI for paper 150: Quantifying Architectural Experience Using Visual Language Models: Does AI Dream of Rendered Spaces?">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 12:55 - 13:05</span>
@@ -1427,7 +1457,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Lei Li, Yixin Hao and Runjia Tian</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #727272; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365346" aria-label="HKU DOI for paper 304: Zero-Shot Architectural Style Classification with Large Language Models">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:05 - 13:15</span>
@@ -1439,7 +1469,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Li Zhang, Jiawei Wang, Zhicheng Wang, Yuetong Wu, Han Li and Bo Gao</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #727272; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365811" aria-label="HKU DOI for paper 456: Evaluation Method of AI-Generated Architectural Facade Images Based on DCNN">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:15 - 13:25</span>
@@ -1451,7 +1481,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Dongming Xu, Weirun Lin, Xinyi Shen, Sherif Eltarabishy and Davis Adam</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #727272; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350562" aria-label="HKU DOI for paper 59: Intelligent Spatial Planning: A Multidimensional Study on Swiss Residential Design Using Large Language model (GPT-4)">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:25 - 13:35</span>
@@ -1471,9 +1501,10 @@ Niepert and Thomas Wortmann</div>
                 <div class="paper-content">
                     <div class="paper-title">CAN AI-BASED SUGGESTIONS SUPPORT DESIGNING IN IMMERSIVE ENVIRONMENTS?
 </div>
+                    <div class="paper-published-title">Published as: How do AI-based Suggestions Support Designing in Immersive Environments? Using Generated Images as Visual References for Architectural Design in Mixed Reality</div>
                     <div class="paper-meta">
                         <div class="author-tag">Tai Shobuya, Yuval Kahlon, Yukiharu Iioka and Haruyuki Fujii</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #7C7C7C; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29348774" aria-label="HKU DOI for paper 68: How do AI-based Suggestions Support Designing in Immersive Environments? Using Generated Images as Visual References for Architectural Design in Mixed Reality">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:00 - 12:10</span>
@@ -1485,7 +1516,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Han Jin, Hao Wang and Ruifeng Tian</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #7C7C7C; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365247" aria-label="HKU DOI for paper 276: Augmented Scale Perception: Exploring a Full-Scale Architectural Education Approach Based on MAR">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:10 - 12:20 </span>
@@ -1495,9 +1526,10 @@ Niepert and Thomas Wortmann</div>
                 <div class="paper-content">
                     <div class="paper-title">VIRTUAL SPACE DESIGN THROUGH PHYSICAL OBJECT RECOGNITION, HOLOLENS-BASED FURNITURE TRACKING AND AI-DRIVEN REAL-TIME LAYOUT GENERATION
 </div>
+                    <div class="paper-published-title">Published as: Mixed-Reality Apartment Layout Design Using Scaled 3D-Printed Furniture Models as Interactive Markers</div>
                     <div class="paper-meta">
                         <div class="author-tag">Wenqian Yang, Anton Savov and Benjamin Dillenguber</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #7C7C7C; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365724" aria-label="HKU DOI for paper 379: Mixed-Reality Apartment Layout Design Using Scaled 3D-Printed Furniture Models as Interactive Markers">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:20 - 12:30</span>
@@ -1509,7 +1541,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Hyeokjin Choi, Jun Seo Lee, Jae Yeon Shin and Seung Hyun Cha</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #7C7C7C; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365760" aria-label="HKU DOI for paper 428: A Framework for Virtual Windows to Enhance Indoor Spatial Experience in Extended Reality">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:30 - 12:40</span>
@@ -1521,7 +1553,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Alexander Urban, Moritz Koegel, Lukas Fink Pielsticker, Alexander Karaivanov, Nicolaj Kirisits and Zeynep Aksöz Balzar</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #7C7C7C; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349950" aria-label="HKU DOI for paper 111: Resonant Blech: Emergent Soundscapes Through Human-AI Interaction">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:40 - 12:50</span>
@@ -1541,9 +1573,10 @@ Niepert and Thomas Wortmann</div>
                 <div class="paper-content">
                     <div class="paper-title">MACHINE LEARNING AND MIXED REALITY-CONTROLLED CABLE ROBOTS FOR REAL-TIME CONSTRUCTION AUTOMATION
 </div>
+                    <div class="paper-published-title">Published as: MR-RL-Robot: A Smart System for Enhanced Construction Safety and Efficiency</div>
                     <div class="paper-meta">
                         <div class="author-tag">Qi Wang, Zhiyong Dong, Maowei Jiang and Peter Búš</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #464646; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349887" aria-label="HKU DOI for paper 87: MR-RL-Robot: A Smart System for Enhanced Construction Safety and Efficiency">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:10 - 13:20</span>
@@ -1555,7 +1588,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Zhiyong Dong, Qi Wang, Maowei Jiang and Peter Búš</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #464646; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350361" aria-label="HKU DOI for paper 149: Enhancing Robotic Embodiment in Architecture: An Intelligent Approach Combining Vision Systems and Generative Neural Networks for Autonomous Design-to-Production">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:20 - 13:30</span>
@@ -1567,7 +1600,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Yalei Zhu, Tianyi Gao, Hua Chai, Xincheng Jiang and Philip F. Yuan</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #464646; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29366024" aria-label="HKU DOI for paper 252: Grasp-to-Mill (GtM) Integrated Workflow for Natural Log Joint Fabrication Based on Multi-Objective Optimization Algorithm">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:30 - 13:40</span>
@@ -1579,7 +1612,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Zhiyong Dong, Zhiqian Liu and Peter Búš</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #464646; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365379" aria-label="HKU DOI for paper 357: Augmented Assembly: an Exploration of Modular Design to Fabrication based on Extended Reality">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:40 - 13:50</span>
@@ -1591,7 +1624,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Qinhui Yang, Hua Chai and Philip F. Yuan</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #464646; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365964" aria-label="HKU DOI for paper 222: Stock-Constrained Design of Irregular Material Based on Graph Neural Networks">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:50 - 14:00</span>
@@ -1613,7 +1646,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Michail Georgiou and Odysseas Georgiou</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #505050; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349881" aria-label="HKU DOI for paper 34: Adaptive Design and Fabrication of Modular Topological Interlocking Assemblies">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 12:45 - 12:55</span>
@@ -1625,7 +1658,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Karagozaiym Turganbek, Sebastian Wimmer, Martin Hutter, Alexander Karaivanov, Nicolaj Kirisits and Zeynep Aksöz-Balzar</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #505050; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350607" aria-label="HKU DOI for paper 155: Adaptive Origami: Fabrication of Pneumatic-actuated Adaptive Folding System">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 12:55 - 13:05</span>
@@ -1635,9 +1668,10 @@ Niepert and Thomas Wortmann</div>
                 <div class="paper-content">
                     <div class="paper-title">DEVELOPING STRESS-LINE RIBBED TIMBER SLABS: LAMINATING TIMBER RIBS WITH STAY-IN-PLACE FORMWORK
 </div>
+                    <div class="paper-published-title">Published as: Stress-Line Inspired Ribbed Timber Slabs: Combining Timber Rib Lamination with Stay-in-Place Formwork</div>
                     <div class="paper-meta">
                         <div class="author-tag">Yiting Sun, Hua Chai, Tianyi Gao and Philip F. Yuan</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #505050; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365934" aria-label="HKU DOI for paper 221: Stress-Line Inspired Ribbed Timber Slabs: Combining Timber Rib Lamination with Stay-in-Place Formwork">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:05 - 13:15</span>
@@ -1649,7 +1683,7 @@ Niepert and Thomas Wortmann</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Kieron Cook and Benay Gursoy</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #505050; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365373" aria-label="HKU DOI for paper 339: A Fabrication Grammar for Robotic Sand Packing: From Precise Actions to Emergent Shapes and Patterns">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:15 - 13:25</span>
@@ -1662,7 +1696,7 @@ Niepert and Thomas Wortmann</div>
                     <div class="paper-meta">
                         <div class="author-tag">Shenzhou Dai, Sihang Liu, Haojun Wang, Yulin Chen and
 Zixiong Lin</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #505050; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349371" aria-label="HKU DOI for paper 27: A Full-Process Digital Method for Recursive Geometric Structure and Machining Parameter Generation Targeting the Reutilization of Curved Timber">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:25 - 13:35</span>
@@ -1684,7 +1718,7 @@ Zixiong Lin</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">M. Hank Haeusler, Azia Carrother, Cristina Ramos Jaime, Christopher Bamborough and Ivana Kuzmanovska</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5A5A5A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349644" aria-label="HKU DOI for paper 79: Consolidated Empirical Bio-material Repository">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:00 - 12:10</span>
@@ -1694,9 +1728,10 @@ Zixiong Lin</div>
                 <div class="paper-content">
                     <div class="paper-title">GENERATIVE DESIGN INTELLIGENCE: EXTRACTING DESIGN SPECIFIC SUSTAINABILITY INSIGHTS AND MATERIAL METRICS FROM GENERATIVE ARTIFICIAL INTELLIGENCE OUTPUT
 </div>
+                    <div class="paper-published-title">Published as: Insights Informed Generative AI for Design: Incorporating Real-world Data for Text-to-Image Output</div>
                     <div class="paper-meta">
                         <div class="author-tag">Richa Gupta and Alexander Htet Kyaw</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5A5A5A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365358" aria-label="HKU DOI for paper 313: Insights Informed Generative AI for Design: Incorporating Real-world Data for Text-to-Image Output">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:10 - 12:20 </span>
@@ -1706,9 +1741,10 @@ Zixiong Lin</div>
                 <div class="paper-content">
                     <div class="paper-title">ENVIRONMENTAL-DRIVEN DIGITAL FABRICATION: CONTROLLING 3D-PRINTING PARAMETERS WITH DATA FROM CFD SIMULATION
 </div>
+                    <div class="paper-published-title">Published as: Environmental-driven Making: Clay 3D Printing Instructed by Airflow Data</div>
                     <div class="paper-meta">
                         <div class="author-tag">Hangchuan Wei, Richard Beckett and Marjan Colletti</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5A5A5A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350490" aria-label="HKU DOI for paper 133: Environmental-driven Making: Clay 3D Printing Instructed by Airflow Data">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:20 - 12:30</span>
@@ -1720,7 +1756,7 @@ Zixiong Lin</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Giacomo Montiani, Matthias Helmreich and Achilleas Xydis</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #5A5A5A; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365751" aria-label="HKU DOI for paper 395: Optimized Acoustics for Meeting Pods">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 12:30 - 12:40</span>
@@ -1742,7 +1778,7 @@ Zixiong Lin</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Yu Li, Jiapan Sun, Bingbing Fan and Yixuan Liu</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #646464; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365778" aria-label="HKU DOI for paper 447: Design and manufacture of waste timber composite panels: sustainable and innovative use of recycled timber">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:10 - 13:20</span>
@@ -1752,9 +1788,10 @@ Zixiong Lin</div>
                 <div class="paper-content">
                     <div class="paper-title">FROM CRAFT TO COMMUNITY: PARTICIPATORY UPCYCLING IN PUBLIC HOUSING VIA DIGITAL FABRICATION
 </div>
+                    <div class="paper-published-title">Published as: From Craft to Community: A Digital Fabrication Framework for Participatory Upcycling of Urban Waste</div>
                     <div class="paper-meta">
                         <div class="author-tag">Provides Ng, Patrick So, Boyuan Yu, Jianing Luo, Evan Wu and Addin Cui</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #646464; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350424" aria-label="HKU DOI for paper 48: From Craft to Community: A Digital Fabrication Framework for Participatory Upcycling of Urban Waste">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:20 - 13:30</span>
@@ -1766,7 +1803,7 @@ Zixiong Lin</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Oceane Durand-Maniclas, Gulnaz Aksenova and Catherine De Wolf</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #646464; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350724" aria-label="HKU DOI for paper 162: Material Reuse in Heritage Conservation: Developing A Digital Design-to-Production Circular Workflow">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:30 - 13:40</span>
@@ -1778,7 +1815,7 @@ Zixiong Lin</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Siwen Cao, Hao Sun and Ziyu Tong</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #646464; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29350142" aria-label="HKU DOI for paper 127: BPMN-based building project lifecycle analysis with a core of BIM: Taking a campus project as an example">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 02, 13:50 - 14:00</span>
@@ -1800,7 +1837,7 @@ Zixiong Lin</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Mehrun-Nisa Raja, Halil Erhan, Md Zishaan Khan and Tina Bahroz</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #6E6E6E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365910" aria-label="HKU DOI for paper 206: Gamification as a Tool for Enhancing Public Engagement in Built-Environment Design">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 12:45 - 12:55</span>
@@ -1812,7 +1849,7 @@ Zixiong Lin</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Ilayda Memis, Frank Petzold and Gerhard Schubert</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #6E6E6E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29349527" aria-label="HKU DOI for paper 74: Architectural Interfaces for Shared Spaces: A Multi-User Perspective on Intelligent Environment Interactions">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 12:55 - 13:05</span>
@@ -1822,9 +1859,10 @@ Zixiong Lin</div>
                 <div class="paper-content">
                     <div class="paper-title">CRAFTING A PARTICIPATORY APPROACH TOWARDS TRADITIONAL VIETNAMESE WEAVING AND DIGITAL COMPUTATION
 </div>
+                    <div class="paper-published-title">Published as: Integrating Traditional Vietnamese Bamboo and Rattan Weaving with Computational Design: A Modular Approach to Sustainable Craft</div>
                     <div class="paper-meta">
                         <div class="author-tag">Hojung Kim</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #6E6E6E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29348765" aria-label="HKU DOI for paper 137: Integrating Traditional Vietnamese Bamboo and Rattan Weaving with Computational Design: A Modular Approach to Sustainable Craft">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:05 - 13:15</span>
@@ -1836,7 +1874,7 @@ Zixiong Lin</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Darcy Zelenko, Jean-Paul Rollo, Isabel Solin, Sahar Soltani, Duncan Maxwell and Camilo Cruz Gambardella</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #6E6E6E; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29351183" aria-label="HKU DOI for paper 180: Design Quality Housing Assessment Methodology: Supporting Heuristics with Evidence-Based Decision-Making">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 03, 13:15 - 13:25</span>
@@ -1859,7 +1897,7 @@ Prof. Dr. Kam-Ming Mark Tam</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Tejas Chavan, Houssame E. Hsain, Camiel Weijenberg and Sayjel V. Patel</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #404040; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365466" aria-label="HKU DOI for paper 458: Catalytic Design Interfaces: AI-Guided Building Massing and Automated Compliance">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 15:10 - 15:30</span>
@@ -1873,7 +1911,7 @@ Prof. Dr. Kam-Ming Mark Tam</div>
                         <div class="author-tag">M. Hank Haeusler, Ivana Kuzmanovska, Christopher
 Bamborough, Mark Burry, Jane Burry, Michael Ostwald, Blair
 Kuys, Sisi Zlatanova and George Shinkle</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #404040; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29270555" aria-label="HKU DOI for paper 82: Towards an interdisciplinary academia industry research nexus - Collaborative Pathways to Sustainable Digital Innovation in AEC">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 15:30 - 15:50</span>
@@ -1885,7 +1923,7 @@ Kuys, Sisi Zlatanova and George Shinkle</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Weiheng Hu, Yuval Kahlon, Momoko Nakatani and Haruyuki Fujii</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #404040; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29345678" aria-label="HKU DOI for paper 330: Rethinking Participatory Architectural Design: Harnessing Immersive Environments &amp; AI for Facilitating Designer-Stakeholder Collaboration">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 15:50 - 16:10</span>
@@ -1897,7 +1935,7 @@ Kuys, Sisi Zlatanova and George Shinkle</div>
 </div>
                     <div class="paper-meta">
                         <div class="author-tag">Igor Pantic, Soomeen Hahm, Peter Búš and Zhiyong Dong</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #404040; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29347415" aria-label="HKU DOI for paper 389: From Augmentation to Autonomy: Human–XR–Robot Synergies in Advanced Design and Construction">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 16:10 - 16:30</span>
@@ -1910,7 +1948,7 @@ Kuys, Sisi Zlatanova and George Shinkle</div>
                     <div class="paper-meta">
                         <div class="author-tag">Matias del Campo, Joseph Kenny, Eleni Vasiliki Alexi,
 Sandra Manninger and Dr. Daniela Mitterberger</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #404040; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365481" aria-label="HKU DOI for paper 427: Towards AIXR: Designing a Framework for AI-Informed Human-Robot Collaborative Assembly of Nonuniform Material in Extended Reality">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 16:30 - 16:50</span>
@@ -1925,7 +1963,7 @@ Sandra Manninger and Dr. Daniela Mitterberger</div>
 Farahbod Heidari, Alex Binh Vinh Duc Nguyen, Yiming Liu,
 Umaru Mohammed Bongwirnso, Sihao Chen, Thomas Fischer and
 Christiane M. Herr</div>
-                        <div class="additional-topics"><span class="session-badge" style="background-color: #404040; color: white; margin-left: 5px;" title="Coming soon">DOI</span></div>
+                        <div class="additional-topics"><a class="session-badge publication-doi" href="https://doi.org/10.25442/hku.29365502" aria-label="HKU DOI for paper 445: Buildings as Symbiotic Systems: Cybernetic Adaptation between Technical and Biological Systems in Architecture">HKU DOI</a></div>
                     </div>
                 </div>
                 <span class="paper-timestamp">Jul 04, 16:50 - 17:10</span>
@@ -2088,6 +2126,16 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
             });
         }
+
+        // Dimmed papers remain visible for context, but their links should not
+        // interrupt keyboard navigation through the selected papers.
+        paperRows.forEach(row => {
+            const excluded = row.classList.contains('hidden') || row.classList.contains('day-hidden');
+            row.querySelectorAll('a').forEach(link => {
+                if (excluded) link.setAttribute('tabindex', '-1');
+                else link.removeAttribute('tabindex');
+            });
+        });
     }
     
     // Day filter event listeners
@@ -2096,8 +2144,12 @@ document.addEventListener('DOMContentLoaded', function() {
             const selectedDay = this.getAttribute('data-day');
             
             // Update active day filter
-            dayFilterTags.forEach(t => t.classList.remove('active'));
+            dayFilterTags.forEach(t => {
+                t.classList.remove('active');
+                t.setAttribute('aria-pressed', 'false');
+            });
             this.classList.add('active');
+            this.setAttribute('aria-pressed', 'true');
             
             currentDay = selectedDay;
             applyFilters();
@@ -2110,8 +2162,12 @@ document.addEventListener('DOMContentLoaded', function() {
             const selectedTopic = this.getAttribute('data-topic');
             
             // Update active topic filter
-            filterTags.forEach(t => t.classList.remove('active'));
+            filterTags.forEach(t => {
+                t.classList.remove('active');
+                t.setAttribute('aria-pressed', 'false');
+            });
             this.classList.add('active');
+            this.setAttribute('aria-pressed', 'true');
             
             currentTopic = selectedTopic;
             applyFilters();
@@ -2158,18 +2214,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
     return false;
   }
-  const clipboard = new window.ClipboardJS('.code-copy-button', {
-    text: function(trigger) {
-      const codeEl = trigger.previousElementSibling.cloneNode(true);
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
-        }
-      }
-      return codeEl.innerText;
-    }
-  });
-  clipboard.on('success', function(e) {
+  const onCopySuccess = function(e) {
     // button target
     const button = e.trigger;
     // don't keep focus
@@ -2201,7 +2246,47 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }, 1000);
     // clear code selection
     e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
   });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("https:\/\/caadfutures2025\.hku\.hk");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
   function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
     const config = {
       allowHTML: true,
@@ -2236,7 +2321,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       try { href = new URL(href).hash; } catch {}
       const id = href.replace(/^#\/?/, "");
       const note = window.document.getElementById(id);
-      return note.innerHTML;
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
     });
   }
   const xrefs = window.document.querySelectorAll('a.quarto-xref');
