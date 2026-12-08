@@ -1,0 +1,970 @@
+{
+  "verified_on": "2026-12-08",
+  "sources": {
+    "Springer": "https://doi.org/10.1007/978-3-032-39685-3",
+    "HKU Volume I": "https://doi.org/10.25442/hku.29265815",
+    "HKU Volume II": "https://doi.org/10.25442/hku.29364860"
+  },
+  "programme_override_note": "The final schedule assigns graph/concrete recycling to #329 at 10:35 and urban morphology to #148 at 11:05 on 3 July 2025. The workbook already has correct authors and abstracts by submission ID; only titles and times are crossed. These overrides keep the final title/time pairings and restore the correct submission identities.",
+  "programme_overrides": {
+    "148": {
+      "Title": "AN URBAN MORPHOLOGY ANALYSIS FRAMEWORK FOR SYNERGISTIC IMPROVEMENT OF MULTIPLE PERFORMANCE OBJECTIVES: EXEMPLIFIED BY OUTDOOR THERMAL COMFORT AND BUILDING ENERGY EFFICIENCY",
+      "TitleAlt": "AN URBAN MORPHOLOGY ANALYSIS FRAMEWORK FOR SYNERGISTIC IMPROVEMENT OF MULTIPLE PERFORMANCE OBJECTIVES: EXEMPLIFIED BY OUTDOOR THERMAL COMFORT AND BUILDING ENERGY EFFICIENCY",
+      "Time": "11:05 - 11:20"
+    },
+    "329": {
+      "Title": "A GRAPH-BASED PREDICTION MODEL FOR SUSTAINABLE URBAN RENEWAL: INTEGRATING GRAPH CONVOLUTIONAL NETWORKS FOR CONCRETE RECYCLING POTENTIAL EVALUATION",
+      "TitleAlt": "A GRAPH-BASED PREDICTION MODEL FOR SUSTAINABLE URBAN RENEWAL: INTEGRATING GRAPH CONVOLUTIONAL NETWORKS FOR CONCRETE RECYCLING POTENTIAL EVALUATION",
+      "Time": "10:35 - 10:50"
+    }
+  },
+  "papers": {
+    "5": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29348945",
+      "published_title": "Superiority of High-Dimensional Latent Variable Representation in Urban Spatial Structure: Evidence from an Urban Climate Study",
+      "published_authors": [
+        "Yanting Shen",
+        "Mengqing Yu",
+        "Chenyu Huang",
+        "Jiawei Yao"
+      ],
+      "show_published_title": false
+    },
+    "19": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349179",
+      "published_title": "Integrating Regulatory Compliance In AI-Assisted Architectural Design",
+      "published_authors": [
+        "Tinghao Feng",
+        "Yulu Zhang",
+        "Xinhui Xu",
+        "Zhengcheng He",
+        "Wenjing Li",
+        "Philip F. Yuan"
+      ],
+      "show_published_title": false
+    },
+    "27": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349371",
+      "published_title": "A Full-Process Digital Method for Recursive Geometric Structure and Machining Parameter Generation Targeting the Reutilization of Curved Timber",
+      "published_authors": [
+        "Shenzhou Dai",
+        "Sihang Liu",
+        "Haojun Wang",
+        "Yulin Chen",
+        "Zixiong Lin"
+      ],
+      "show_published_title": false
+    },
+    "29": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349755",
+      "published_title": "Understand Urban Building Energy Consumption with Explainable Machine Learning Approaches",
+      "published_authors": [
+        "Hang Xu",
+        "Chengxuan Li",
+        "Patrick Kastner",
+        "Timur Dogan"
+      ],
+      "show_published_title": false
+    },
+    "33": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_1",
+      "published_title": "Transforming Architectural Education: The Impact of VR and AR on Understanding Building Energy Efficiency",
+      "published_authors": "Kifah Alhazzaa, Wei Yan",
+      "show_published_title": false
+    },
+    "34": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349881",
+      "published_title": "Adaptive Design and Fabrication of Modular Topological Interlocking Assemblies",
+      "published_authors": [
+        "Michail Georgiou",
+        "Odysseas Georgiou"
+      ],
+      "show_published_title": false
+    },
+    "36": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_2",
+      "published_title": "Parametric Biomimicry: Translating Spiral Seashell Formation into Robotic 3D Printing",
+      "published_authors": "Ali Farajmandi, Negar Kalantar",
+      "show_published_title": false
+    },
+    "41": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349989",
+      "published_title": "Collaborative, Conversational Architectural Design Process between Human Designers and Multimodal Agentic AIs for Early-stage Design Exploration",
+      "published_authors": [
+        "Lok Hang Cheung",
+        "Likai Wang",
+        "Juan Carlos Dall’Asta"
+      ],
+      "show_published_title": true
+    },
+    "45": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350163",
+      "published_title": "Architectural Preference Prediction Based on MBTI",
+      "published_authors": [
+        "Xinhui Xu",
+        "Yulu Zhang",
+        "Wenxuan Wang",
+        "Tinghao Feng",
+        "Zhengcheng He",
+        "Philip F. Yuan"
+      ],
+      "show_published_title": true
+    },
+    "46": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350301",
+      "published_title": "Beyond Border Vacuums: A Machine Learning Critique of Park Boundary Vitality in Manhattan’s Contrasting Morphologies",
+      "published_authors": [
+        "Yutong Wu",
+        "Jiani Du",
+        "Zhao Zhang",
+        "Tu Han"
+      ],
+      "show_published_title": true
+    },
+    "48": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350424",
+      "published_title": "From Craft to Community: A Digital Fabrication Framework for Participatory Upcycling of Urban Waste",
+      "published_authors": [
+        "Patrick So",
+        "Boyuan Yu",
+        "Jianing Luo",
+        "Evan Wu",
+        "Zhongding Cui",
+        "Provides Ng"
+      ],
+      "show_published_title": true
+    },
+    "50": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_20",
+      "published_title": "Heterogeneity in Travel Preferences Between Residents and Tourists: Evidence from Social Media and Street View Imagery",
+      "published_authors": "Zhixian Li, Sisi Zlatanova",
+      "show_published_title": true
+    },
+    "55": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_7",
+      "published_title": "Shadow-Based Path Detection in Informal Settlements Utilizing Shadow Detection and Graph-Based Vectorization to Uncover Informal Road Networks in High-Density Slum Areas",
+      "published_authors": "Sevan Mohammadpour, Angelos Chronis, Oana Taut, Erfan Rezaei Azari, Cheng Hen Chen, Joshua Oates",
+      "show_published_title": true
+    },
+    "59": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350562",
+      "published_title": "Intelligent Spatial Planning: A Multidimensional Study on Swiss Residential Design Using Large Language model (GPT-4)",
+      "published_authors": [
+        "DongMing Xu",
+        "WeiRun Lin",
+        "XinYi Shen",
+        "Sherif Eltarabishy",
+        "Davis Adam"
+      ],
+      "show_published_title": false
+    },
+    "68": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29348774",
+      "published_title": "How do AI-based Suggestions Support Designing in Immersive Environments? Using Generated Images as Visual References for Architectural Design in Mixed Reality",
+      "published_authors": [
+        "Tai Shobuya",
+        "Yuval Kahlon",
+        "Yukiharu Iioka",
+        "Haruyuki Fujii"
+      ],
+      "show_published_title": true
+    },
+    "71": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349107",
+      "published_title": "Performance-based Urban Environmental Restoration: A Multi-Layered Cellular Automata Model for Ecological Design Simulation in High-Density Cities",
+      "published_authors": [
+        "Yiming Liu",
+        "Christiane M. Herr"
+      ],
+      "show_published_title": false
+    },
+    "74": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349527",
+      "published_title": "Architectural Interfaces for Shared Spaces: A Multi-User Perspective on Intelligent Environment Interactions",
+      "published_authors": [
+        "Ilayda Memis",
+        "Gerhard Schubert",
+        "Frank Petzold"
+      ],
+      "show_published_title": false
+    },
+    "79": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349644",
+      "published_title": "Consolidated Empirical Bio-material Repository",
+      "published_authors": [
+        "Azia Carothers",
+        "M. Hank Haeusler",
+        "Cristina Ramos Jaime",
+        "Ivana Kuzmanovska",
+        "Chris Bamborough"
+      ],
+      "show_published_title": false
+    },
+    "80": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349782",
+      "published_title": "AI2D-Architecture: a Benchmark for Evaluating Multimodal Large Language Models in Architecture",
+      "published_authors": [
+        "Xuyou Yang",
+        "Immanuel Koh"
+      ],
+      "show_published_title": false
+    },
+    "82": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29270555",
+      "published_title": "Towards an interdisciplinary academia industry research nexus - Collaborative Pathways to Sustainable Digital Innovation in AEC",
+      "published_authors": [
+        "M. Hank Haeusler",
+        "Chris Bamborough",
+        "Jane Burry",
+        "Mark Burry",
+        "Blair Kuys",
+        "Ivana Kuzmanovska",
+        "Michael J. Ostwald",
+        "George Shinkle",
+        "Sisi Zlatanova"
+      ],
+      "show_published_title": false
+    },
+    "87": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349887",
+      "published_title": "MR-RL-Robot: A Smart System for Enhanced Construction Safety and Efficiency",
+      "published_authors": [
+        "Qi Wang",
+        "Zhiyong Dong",
+        "Maowei Jiang",
+        "Yusong Hu",
+        "Peter Búš"
+      ],
+      "show_published_title": true
+    },
+    "111": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29349950",
+      "published_title": "Resonant Blech: Emergent Soundscapes Through Human-AI Interaction",
+      "published_authors": [
+        "Alexander Urban",
+        "Moritz Koegel",
+        "Lukas Fink Pielsticker",
+        "Alexander Karaivanov",
+        "Nicolaj Kirisits",
+        "Zeynep Aksöz Balzar"
+      ],
+      "show_published_title": false
+    },
+    "114": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_3",
+      "published_title": "ConStructGNN: A Graph Neural Network Framework for Adaptive 3D Architectural Layout",
+      "published_authors": "Quan Zhou, Yize Li, Zejian Li, Immanuel Koh",
+      "show_published_title": false
+    },
+    "121": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350076",
+      "published_title": "Enhancing Urban Vitality through Interactive XR Installations: Fostering Engagement and Environmental Awareness",
+      "published_authors": [
+        "Xiaoxin Lu",
+        "Hanzhe Bao",
+        "Tiantian Lo"
+      ],
+      "show_published_title": false
+    },
+    "126": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_13",
+      "published_title": "Stepwise Generation Method for Competition-Level Floor Plans of Medium and Large-Scale Gymnasiums Based on Rule Constraints and Diffusion Models",
+      "published_authors": "Meng Yufan, Huang Yetong, Wang Zhenyu, Zheng Fang",
+      "show_published_title": false
+    },
+    "127": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350142",
+      "published_title": "BPMN-based building project lifecycle analysis with a core of BIM: Taking a campus project as an example",
+      "published_authors": [
+        "Siwen Cao",
+        "Hao Sun",
+        "Ziyu Tong"
+      ],
+      "show_published_title": false
+    },
+    "132": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_4",
+      "published_title": "Robotic Fabrication and Conformal 3D Printing for a Hybrid Natural Timber-Bamboo Structure",
+      "published_authors": "Xinyue Xia, Haojie Fan, Shunuo Li, Huangyan Zheng, Haoyi Xu, Sining Wang",
+      "show_published_title": true
+    },
+    "133": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350490",
+      "published_title": "Environmental-driven Making: Clay 3D Printing Instructed by Airflow Data",
+      "published_authors": [
+        "Hangchuan Wei",
+        "Marjan Colletti",
+        "Richard Beckett"
+      ],
+      "show_published_title": true
+    },
+    "134": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_14",
+      "published_title": "Floor Plan Affordance Prediction is the Floor Plan Layout Determined by Its Outline or the Architect?",
+      "published_authors": "Martin Bielik, Milan Valasek, Luyang Zhang, Sven Schneider, Reinhard König",
+      "show_published_title": false
+    },
+    "135": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_15",
+      "published_title": "Bridging the Gap Enhancing AI-Generated Floor Plans with Multi-Modal Data Integration",
+      "published_authors": "Martin Bielik, Sven Schneider, Luyang Zhang, Milan Valasek, Reinhard König",
+      "show_published_title": false
+    },
+    "137": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29348765",
+      "published_title": "Integrating Traditional Vietnamese Bamboo and Rattan Weaving with Computational Design: A Modular Approach to Sustainable Craft",
+      "published_authors": [
+        "Hojung Kim",
+        "Elijah Oliver"
+      ],
+      "show_published_title": true
+    },
+    "141": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350049",
+      "published_title": "Beyond LLMs: Integrating AI Tools and Methods in theDesign Process",
+      "published_authors": [
+        "Jaechang Ko",
+        "Sora Key",
+        "Mark J. Clayton"
+      ],
+      "show_published_title": true
+    },
+    "145": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350238",
+      "published_title": "Comparing different Building representations for readability by Large Language Models",
+      "published_authors": [
+        "Guy Austern",
+        "Moria Schwarz",
+        "Boaz Sternfeld"
+      ],
+      "show_published_title": false
+    },
+    "148": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_21",
+      "published_title": "An Analytical Framework for Urban Morphology to Synergistically Enhance Outdoor Thermal Comfort and Building Energy Efficiency",
+      "published_authors": "Minghao Wang, Chi Zhang, Yuchen Qin, Shen Xu",
+      "show_published_title": true
+    },
+    "149": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350361",
+      "published_title": "Enhancing Robotic Embodiment in Architecture: An Intelligent Approach Combining Vision Systems and Generative Neural Networks for Autonomous Design-to-Production",
+      "published_authors": [
+        "Zhiyong Dong",
+        "Peter Búš",
+        "Qi Wang",
+        "Maowei Jiang"
+      ],
+      "show_published_title": false
+    },
+    "150": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350478",
+      "published_title": "Quantifying Architectural Experience Using Visual Language Models: Does AI Dream of Rendered Spaces?",
+      "published_authors": [
+        "Gal Guz",
+        "Nikolas Martelaro",
+        "Gerhard Schubert",
+        "Jonathan Dortheimer"
+      ],
+      "show_published_title": true
+    },
+    "151": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_26",
+      "published_title": "Generating Open Office Layouts Using Flexible Architectural Components",
+      "published_authors": "Sivan Grodsky, Alex Binh Vinh Duc Nguyen, Panos Chatzitsakyris, Danut Bidasca, Thanasis Farangas, Andrew Vande Moere et al.",
+      "show_published_title": false
+    },
+    "155": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350607",
+      "published_title": "Adaptive Origami: Fabrication of Pneumatic-actuated Adaptive Folding System",
+      "published_authors": [
+        "Karagozaiym Turganbek",
+        "Sebastian Wimmer",
+        "Martin Hutter",
+        "Alexander Karaivanov",
+        "Nicolaj Kirisits",
+        "Zeynep Aksöz Balzar"
+      ],
+      "show_published_title": false
+    },
+    "162": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350724",
+      "published_title": "Material Reuse in Heritage Conservation: Developing A Digital Design-to-Production Circular Workflow",
+      "published_authors": [
+        "Oceane Durand-Maniclas",
+        "Gulnaz Aksenova"
+      ],
+      "show_published_title": false
+    },
+    "169": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29350997",
+      "published_title": "ArchSeek: Retrieving Architectural Case Studies Using Vision-Language Models",
+      "published_authors": [
+        "Danrui Li",
+        "Yichao Shi",
+        "Yaluo Wang",
+        "Ziying Shi",
+        "Mubbasir Kapadia"
+      ],
+      "show_published_title": true
+    },
+    "178": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_16",
+      "published_title": "CNT Fiber-Woven Prototypes: Zero Weight, Infinite Span",
+      "published_authors": "Juan José Castellón, Allen Biehle, Samantha Garza",
+      "show_published_title": false
+    },
+    "180": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29351183",
+      "published_title": "Design Quality Housing Assessment Methodology: Supporting Heuristics with Evidence-Based Decision-Making",
+      "published_authors": [
+        "Darcy Zelenko",
+        "Isabel Solin",
+        "Jean-Paul Rollo",
+        "Sahar Soltani",
+        "Camilo Cruz Gambardella",
+        "Duncan Maxwell"
+      ],
+      "show_published_title": false
+    },
+    "193": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_8",
+      "published_title": "Investigating Self-shaping Fibre Composites: Tunning Curing Parameters to Optimize Resulting Curvature",
+      "published_authors": "Ariel Yakobi, Eran Sharon, Arielle Blonder",
+      "show_published_title": false
+    },
+    "196": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_27",
+      "published_title": "Open-Source Approaches to Integrating Advanced Robotic Systems in Architecture",
+      "published_authors": "Celso Urroz, Shermeen Yousif",
+      "show_published_title": true
+    },
+    "198": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_28",
+      "published_title": "Emotional Responses to Site Planning Layouts: A Data-Driven Analysis Using Deep Learning",
+      "published_authors": "Qian Cao, Weijing Wang, Rudi Stouffs",
+      "show_published_title": true
+    },
+    "206": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365910",
+      "published_title": "Gamification as a Tool for Enhancing Public Engagement in Built-Environment Design",
+      "published_authors": [
+        "Mehrun-Nisa Raja",
+        "Halil Erhan",
+        "Md Zishaan Khan",
+        "Tina Behrouz"
+      ],
+      "show_published_title": false
+    },
+    "210": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_22",
+      "published_title": "Discovering Pareto-Efficient Urban Networks Through Shape Grammar, Multi-Objective Optimisation and Machine Learning",
+      "published_authors": "Yanran Shan, Kam-Ming Mark Tam",
+      "show_published_title": false
+    },
+    "217": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29377568",
+      "published_title": "Morphological Sections Through Latent Space: Towards an attribute centric approach to generative floor plandesign exploration",
+      "published_authors": [
+        "Wang Xin",
+        "Sam Conrad Joyce"
+      ],
+      "show_published_title": true
+    },
+    "221": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365934",
+      "published_title": "Stress-Line Inspired Ribbed Timber Slabs: Combining Timber Rib Lamination with Stay-in-Place Formwork",
+      "published_authors": [
+        "Yiting Sun",
+        "Hua Chai",
+        "Tianyi Gao",
+        "Philip F. Yuan"
+      ],
+      "show_published_title": true
+    },
+    "222": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365964",
+      "published_title": "Stock-Constrained Design of Irregular Material Based on Graph Neural Networks",
+      "published_authors": [
+        "Qinhui Yang",
+        "Hua Chai",
+        "Philip F. Yuan"
+      ],
+      "show_published_title": false
+    },
+    "230": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_23",
+      "published_title": "Computing Beyond the Vitruvian Canon: Ambiguity as a Catalyst in Computational Design Theory",
+      "published_authors": "Hayri Dortdivanlioglu",
+      "show_published_title": false
+    },
+    "231": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_17",
+      "published_title": "Reading Between the Lines: Bridging AI and Architectural Knowledge in Floorplan Understanding",
+      "published_authors": "Marija Mateljan, Seyran Khademi, Georg Vrachliotis",
+      "show_published_title": false
+    },
+    "238": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_9",
+      "published_title": "Design Validation and Conflict Resolution for Robotic Fabrication: A Multi-stage Framework for Complex and Non-repetitive Processes",
+      "published_authors": "Pok Yin Victor Leung, Yijiang Huang",
+      "show_published_title": true
+    },
+    "240": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365973",
+      "published_title": "Enhancing End-to-End Processing, Analysis, and Visualisation of Citizen Participation Data in Urban Design and Planning",
+      "published_authors": [
+        "Cem Ataman",
+        "Bige Tunçer",
+        "Simon Perrault"
+      ],
+      "show_published_title": false
+    },
+    "250": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_24",
+      "published_title": "Exploring the Relationship Between Perceived Geographic Authenticity and Streetscape Features Using Machine Learning",
+      "published_authors": "Zixi Zhang, Wenjing Li, Waishan Qiu",
+      "show_published_title": true
+    },
+    "252": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29366024",
+      "published_title": "Grasp-to-Mill (GtM) Integrated Workflow for Natural Log Joint Fabrication Based on Multi-Objective Optimization Algorithm",
+      "published_authors": [
+        "Yalei Zhu",
+        "Tianyi Gao",
+        "Hua Chai",
+        "Philip F. Yuan"
+      ],
+      "show_published_title": false
+    },
+    "253": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_18",
+      "published_title": "Prompt-To-Production: AI-Driven Design and Robotic Fabrication for Rapidly Reconfigurable Circular Timber Assemblies",
+      "published_authors": "Nils Opgenorth, Zhenxiang Huang, Jonas Mertens, Hans Jakob Wagner, Achim Menges",
+      "show_published_title": false
+    },
+    "255": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365007",
+      "published_title": "Two-Way Interventive Design and Manufacturing: Real-time design and materiality visualization through mixed reality systems based on hand tracking",
+      "published_authors": [
+        "Jiaxiang Luo",
+        "Tiantian Lo",
+        "Xin Lu"
+      ],
+      "show_published_title": false
+    },
+    "262": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_10",
+      "published_title": "Computational Optimization of UAV Noise Reduction Strategies in High-Density Urban Logistics",
+      "published_authors": "Le Zhao, Thomas Fischer, Wowei Zhang, Christiane M. Herr",
+      "show_published_title": true
+    },
+    "276": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365247",
+      "published_title": "Augmented Scale Perception: Exploring a Full-Scale Architectural Education Approach Based on MAR",
+      "published_authors": [
+        "Han Jin",
+        "Hao Wang",
+        "Ruifeng Tian"
+      ],
+      "show_published_title": false
+    },
+    "278": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365262",
+      "published_title": "Sustainable Social Building Assistant (SSoBA): Transforming Energy Use via Digital Twins, Environmental Sensing and Occupant Behaviour Change",
+      "published_authors": [
+        "Frederick Peter Ortner",
+        "Sezgi Yalcinkaya",
+        "HAN Chewon",
+        "Simon Perrault",
+        "Kwan Wei Lek",
+        "Praveen Govindarajan"
+      ],
+      "show_published_title": false
+    },
+    "299": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365301",
+      "published_title": "Computing Urban Tissue: Landslide Mitigation Strategy of Urban Infrastructure Design",
+      "published_authors": [
+        "Chuheng Tan",
+        "Shaopo Huang",
+        "Haipeng Zhong",
+        "Quan Zhou"
+      ],
+      "show_published_title": false
+    },
+    "304": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365346",
+      "published_title": "Zero-Shot Architectural Style Classification with Large Language Models",
+      "published_authors": [
+        "Lei Li",
+        "Yixin Hao",
+        "Runjia Tian"
+      ],
+      "show_published_title": false
+    },
+    "313": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365358",
+      "published_title": "Insights Informed Generative AI for Design: Incorporating Real-world Data for Text-to-Image Output",
+      "published_authors": [
+        "Richa Gupta",
+        "Alexander Htet Kyaw"
+      ],
+      "show_published_title": true
+    },
+    "314": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_25",
+      "published_title": "Generative Design for Coastal Resilience: A Computational Approach to Living Shorelines",
+      "published_authors": "Michael A. Dieffenthaller, Karla Saldaña Ochoa, Hallie S. Fischman, Christine Angelini",
+      "show_published_title": false
+    },
+    "329": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_11",
+      "published_title": "A Graph-Based Prediction Model for Sustainable Urban Renewal: Integrating Graph Convolutional Networks for Concrete Recycling Potential Evaluation",
+      "published_authors": "Haoyang He, Han Li, Wanyu Pei, Shuyang Li, Rudi Stouffs",
+      "show_published_title": false
+    },
+    "330": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29345678",
+      "published_title": "Rethinking Participatory Architectural Design: Harnessing Immersive Environments & AI for Facilitating Designer-Stakeholder Collaboration",
+      "published_authors": [
+        "Weiheng Hu",
+        "Yuval Kahlon",
+        "Momoko Nakatani",
+        "Haruyuki Fujii"
+      ],
+      "show_published_title": false
+    },
+    "339": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365373",
+      "published_title": "A Fabrication Grammar for Robotic Sand Packing: From Precise Actions to Emergent Shapes and Patterns",
+      "published_authors": [
+        "Kieron Cook",
+        "Benay Gürsoy"
+      ],
+      "show_published_title": false
+    },
+    "349": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_29",
+      "published_title": "PACS: Phygital-Aided Construction System Based on Modular Customizable Timber Fabrication",
+      "published_authors": "Lo Tiantian, Wu Yuhong, Curry Terrence Michael, Wu Chaozan, Lai Zitian, Pan Yangyang",
+      "show_published_title": true
+    },
+    "357": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365379",
+      "published_title": "Augmented Assembly: an Exploration of Modular Design to Fabrication based on Extended Reality",
+      "published_authors": [
+        "Zhiyong Dong",
+        "Zhiqian Liu",
+        "Qi Wang",
+        "Peter Búš"
+      ],
+      "show_published_title": false
+    },
+    "379": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365724",
+      "published_title": "Mixed-Reality Apartment Layout Design Using Scaled 3D-Printed Furniture Models as Interactive Markers",
+      "published_authors": [
+        "Wenqian Yang",
+        "Anton Savov",
+        "Benjamin Dillenburger"
+      ],
+      "show_published_title": true
+    },
+    "386": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_5",
+      "published_title": "Predicting Stress-Strain Characteristics of 3D Printed BCC Lattice Structures with Variable Grid Gradation Using Neural Networks",
+      "published_authors": "Mahdi Jandaghi Meibodi, Mostafa Hosseini Vajari, Morteza Behzadnasab, Soheil Dariushi",
+      "show_published_title": false
+    },
+    "389": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29347415",
+      "published_title": "From Augmentation to Autonomy: Human–XR–Robot Synergies in Advanced Design and Construction",
+      "published_authors": [
+        "Igor Pantić",
+        "Peter Búš",
+        "Zhiyong Dong",
+        "Soomeen Hahm"
+      ],
+      "show_published_title": false
+    },
+    "395": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365751",
+      "published_title": "Optimized Acoustics for Meeting Pods",
+      "published_authors": [
+        "Giacomo Montiani",
+        "Achilleas Xydis",
+        "Matthias Helmreich"
+      ],
+      "show_published_title": false
+    },
+    "403": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_12",
+      "published_title": "Text-to-Siheyuan LLM-Based Multi-agent Procedural Generation System of Vernacular Architecture in Beijing",
+      "published_authors": "Zixi Zhang, Wenshuo Zhang, Runjia Tian",
+      "show_published_title": false
+    },
+    "426": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_30",
+      "published_title": "Evaluating Augmented Reality as a Tool for Democratizing Built Environment Design",
+      "published_authors": "Tina Behrouz, Halil Erhan, Elif Sezan Yagmur Kilimci",
+      "show_published_title": false
+    },
+    "427": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29365481",
+      "published_title": "Towards AIXR: Designing a Framework for AI-Informed Human-Robot Collaborative Assembly of Nonuniform Material in Extended Reality",
+      "published_authors": [
+        "Matias del Campo",
+        "Joseph Clair Kenny",
+        "Eleni Vasiliki Alexi",
+        "Sandra Manninger",
+        "Daniela Mitterberger"
+      ],
+      "show_published_title": false
+    },
+    "428": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365760",
+      "published_title": "A Framework for Virtual Windows to Enhance Indoor Spatial Experience in Extended Reality",
+      "published_authors": [
+        "Hyeokjin Choi",
+        "Jun Seo Lee",
+        "Jae Yeon Shin",
+        "Seung Hyun Cha"
+      ],
+      "show_published_title": false
+    },
+    "431": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_31",
+      "published_title": "Improving Architectural Form Classification Through Salingaros’ Metrics and Topological Data Analysis",
+      "published_authors": "Chen-An Lee, June-Hao Hou",
+      "show_published_title": false
+    },
+    "440": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_19",
+      "published_title": "Encoding Performance in Digital Weave Design Using AI and Optimisation",
+      "published_authors": "Xinru Thea Li, Kam-Ming Mark Tam",
+      "show_published_title": false
+    },
+    "444": {
+      "venue": "Springer",
+      "doi": "10.1007/978-3-032-39685-3_6",
+      "published_title": "BIM Modelling Assistant with Multi-Agent LLM for Localization and Compliance",
+      "published_authors": "Chao Tang, Kam-Ming Mark Tam, Christiane M. Herr",
+      "show_published_title": true
+    },
+    "445": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29365502",
+      "published_title": "Buildings as Symbiotic Systems: Cybernetic Adaptation between Technical and Biological Systems in Architecture",
+      "published_authors": [
+        "Davide Schaumann",
+        "Andrew Vande Moere",
+        "Yuval Kahlon",
+        "Alex Binh Vinh Duc Nguyen",
+        "Yiming Liu",
+        "Umaru Mohammed",
+        "Sihao Chen",
+        "Thomas Fischer",
+        "Christiane M. Herr"
+      ],
+      "show_published_title": false
+    },
+    "447": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365778",
+      "published_title": "Design and manufacture of waste timber composite panels: sustainable and innovative use of recycled timber",
+      "published_authors": [
+        "Yu Li",
+        "Jiapan Sun",
+        "Yixuan Liu",
+        "Bingbing Fan"
+      ],
+      "show_published_title": false
+    },
+    "453": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365799",
+      "published_title": "Perceptual Urban Form",
+      "published_authors": [
+        "Chee Meng Chan",
+        "Frederick Chando Kim"
+      ],
+      "show_published_title": true
+    },
+    "456": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365811",
+      "published_title": "Evaluation Method of AI-Generated Architectural Facade Images Based on DCNN",
+      "published_authors": [
+        "Li Zhang",
+        "Jiawei Wang",
+        "Zhicheng Wang",
+        "Yuetong Wu",
+        "Han Li",
+        "Qi Zhang",
+        "Bo Gao"
+      ],
+      "show_published_title": false
+    },
+    "457": {
+      "venue": "HKU",
+      "volume": 2,
+      "doi": "10.25442/hku.29365832",
+      "published_title": "Augmenting IFC-Based BIM Models for Graph Neural Network Training of Non-Orthogonal Spatial Typologies: A Context-Informed Design Methodology",
+      "published_authors": [
+        "Matthias Hornung",
+        "Markus Renner",
+        "Diellza Elshani",
+        "Mathias Niepert",
+        "Thomas Wortmann"
+      ],
+      "show_published_title": false
+    },
+    "458": {
+      "venue": "HKU",
+      "volume": 1,
+      "doi": "10.25442/hku.29365466",
+      "published_title": "Catalytic Design Interfaces: AI-Guided Building Massing and Automated Compliance",
+      "published_authors": [
+        "Tejas Chavan",
+        "Houssame E. Hsain",
+        "Camiel Weijenberg",
+        "Sayjel V. Patel"
+      ],
+      "show_published_title": false
+    }
+  }
+}

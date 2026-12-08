@@ -15,15 +15,28 @@ format:
 ## CAAD Futures 2025 : Catalytic Interfaces
 <!-- ### <span style="color:red;"> FINAL SUBMISSION DEADLINE EXTENSION: 6 OCT (23:59 AOE)</span> -->
 
-We are pleased to announce that CAAD Futures 2025 will be held at the University of Hong Kong during the first week of July 2025. 
+```{=html}
+<div class="publication-announcement" role="region" aria-labelledby="publication-announcement-title">
+  <div class="publication-announcement-copy">
+    <h3 id="publication-announcement-title">Proceedings now published</h3>
+    <p>Read the 31-paper Springer proceedings and the HKU companion volumes, all available open access.</p>
+  </div>
+  <div class="publication-actions">
+    <a class="publication-link primary" href="https://doi.org/10.1007/978-3-032-39685-3" target="_blank" rel="noopener noreferrer">Read the Springer Proceedings</a>
+    <a class="publication-link secondary" href="regular.html">Explore all proceedings</a>
+  </div>
+</div>
+```
+
+CAAD Futures 2025 was held at the University of Hong Kong on **2–4 July 2025**.
  
 The theme of CAAD Futures 2025 is ‘Catalytic Interfaces’. This reflects our goals (i) to catalyse collaborative and interdisciplinary research initiatives around emergent computer-aided architectural design (CAAD) research priorities, and (ii) to provide a platform for local, regional, and international researchers in the field of CAAD to interface and collaborate. 
  
-To achieve this, we have designed a dynamic two-pronged programme. Our conference features `Regular Paper Presentations` on emergent interfacing CAAD research. Additionally, a dedicated series of team-based `Catalytic Interfaces` programming will provide infrastructure, both physical and digital, along with focused time and attention for fostering collaboration on new research priorities both during and prior to the conference.  
+The conference featured a two-pronged programme: `Regular Paper Presentations` on emergent interfacing CAAD research, and a dedicated series of team-based `Catalytic Interfaces` activities. These activities provided physical and digital infrastructure, along with focused time and attention, for collaboration on new research priorities before and during the conference.
 
-The paper submission and review process for CAAD Futures 2025 has concluded. Accepted papers will be presented at the conference. 
+Explore the [Technical Programme](conference_papers.qmd) for individual publication links and the [Conference Schedule](schedule.qmd) for a record of the events.
  
-We very much look forward to welcoming you in Hong Kong. 
+Thank you to everyone who joined us in Hong Kong.
  
 <p>Yours sincerely, <p>
 
@@ -51,8 +64,8 @@ Please send all inquiries to [this e-mail address](mailto:caadfutures2025@hku.hk
 
 The website menu is organised to help you easily access everything you need for the conference.
 
-- **Programme** – Explore the technical programme, schedule, and Catalytic Interfaces activities.  
-- **Instructions** – Find submission and presentation guidelines for papers and Catalytic Interfaces.  
+- **Programme** – Explore the published proceedings, technical programme, schedule, and Catalytic Interfaces activities.
+- **Instructions** – Find the archived presentation and Catalytic Interfaces guidelines.
 - **Keynotes** – Meet our keynote speakers and explore their sessions.  
 - **Tickets** – Access tickets for the conference, public keynotes, and side events.  
 - **About** – Learn about travel, the organising committee, and the vision behind the conference.  
@@ -87,4 +100,3 @@ Find out more about the CAAD Futures Foundation [here](https://www.caadfutures.o
   </div>
 </div>
 ```
-

@@ -5,9 +5,50 @@ format:
     toc: false
 ---
 
+# Conference Proceedings
+
+The publications from **CAAD Futures 2025: Catalytic Interfaces**, held at the University of Hong Kong on **2–4 July 2025**, are available open access. The Springer proceedings and the two HKU companion volumes together cover all 87 contributions in the [Technical Programme](conference_papers.qmd).
+
+## Springer Proceedings
+
+*Computer-Aided Architectural Design. Catalytic Interfaces* contains the **31 special-collection and speaker-led papers**. The book is published by Springer in *Communications in Computer and Information Science*, **volume 2941**.
+
+```{=html}
+<div class="publication-actions">
+  <a class="publication-link primary" href="https://doi.org/10.1007/978-3-032-39685-3" target="_blank" rel="noopener noreferrer">Springer Proceedings · Open Access</a>
+</div>
+```
+
+- **Book DOI:** [10.1007/978-3-032-39685-3](https://doi.org/10.1007/978-3-032-39685-3)
+- **Online ISBN:** 978-3-032-39685-3
+- **Citation year:** 2027. The book became available online in November 2026; use the publisher's citation metadata when referencing it.
+
+## HKU Companion Proceedings
+
+The HKU companion volumes contain **50 research papers and six Catalytic Interfaces contributions**. Each contribution has its own HKU DOI and downloadable publication.
+
+```{=html}
+<div class="publication-actions">
+  <a class="publication-link secondary" href="https://doi.org/10.25442/hku.29265815" target="_blank" rel="noopener noreferrer">HKU Companion Proceedings · Volume I</a>
+  <a class="publication-link secondary" href="https://doi.org/10.25442/hku.29364860" target="_blank" rel="noopener noreferrer">HKU Companion Proceedings · Volume II</a>
+</div>
+```
+
+- **Volume I:** six Catalytic Interfaces contributions and research papers 1–29.
+- **Volume II:** research papers 30–50.
+
+[Browse all 87 contributions and their individual DOI links in the Technical Programme →](conference_papers.qmd)
+
+---
+
+<details class="archived-instructions">
+<summary>Archived author instructions · 2025</summary>
+
+The following instructions and deadlines are retained as a record of the 2025 submission process. Submissions are closed; published papers are linked above.
+
 ### Regular Papers
 
-Welcome to the Regular Papers section of CAAD Futures 2025. This page provides essential information for authors of accepted `Springer Book` and `Companion/Compendium Book` papers. Please review the details below carefully.
+These instructions applied to authors of accepted Springer Book and Companion/Compendium Book papers.
 
 #### Conference Details
 
@@ -46,7 +87,7 @@ Welcome to the Regular Papers section of CAAD Futures 2025. This page provides e
   - **Submission**: Please submit using EasyChair by <mark>26 May 2025</mark> 
   - **Reviewer Feedback**: Authors are strongly encouraged to address reviewer feedback in the final submission.
     - **Author Details**: Submissions must include author names and institutional affiliations (**do not** anonymise).
-  - **DOI Assignment**: All accepted papers will be assigned a DOI.
+  - **DOI Assignment**: Individual publication DOIs are now linked in the [Technical Programme](conference_papers.qmd).
 
 - **Exhibition Poster**
   - **Submission**: 
@@ -62,3 +103,5 @@ Welcome to the Regular Papers section of CAAD Futures 2025. This page provides e
 
 <!-- ### Presentations
 A select number of outstanding Companion/Compendium papers will be chosen for short-form presentations during a plenary session. Selection will be announced by the end of the month. -->
+
+</details>

@@ -28,6 +28,8 @@ website:
         href: index.qmd
       - text: "Programme"
         menu:
+          - text: "Proceedings"
+            href: regular.qmd
           - text: "Technical Programme"
             href: conference_papers.qmd
           - text: "Conference Schedule"
@@ -36,8 +38,6 @@ website:
             href: CI_acts.qmd
       - text: "Instructions"
         menu:
-          - text: "Paper: Conference Proceedings"
-            href: regular.qmd
           - text: "Paper: Catalytic Interfaces"
             href: props.qmd
           - text: "Presentation: All Streams"

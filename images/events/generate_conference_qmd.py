@@ -1,4 +1,6 @@
 import pandas as pd
+from pathlib import Path
+import argparse
 from dataframe_to_html_converter import ConferenceHTMLGenerator
 
 def generate_conference_qmd(excel_file_path, output_qmd='conference_papers.qmd'):
@@ -263,9 +265,13 @@ format:
 
 <div class="container">
     <h1>Technical Programme</h1>
-    <p>This technical programme only reflects author names and abstracts from <strong>EasyChair</strong> submission records. 
-    Edits to authorship/abstract made in camera-ready submission will be reflected in conference proceedings.</p>
-    <p><strong>{components['stats']['total_papers']} papers</strong> across <strong>{components['stats']['total_topics']} topics</strong> in <strong>{components['stats']['total_sessions']} sessions</strong></p>
+    <p>Explore the published conference papers in the Springer proceedings and the HKU companion volumes. Each of the <strong>{components['stats']['total_papers']} programme entries</strong> below links to its publication DOI: 31 Springer chapters and 56 HKU contributions.</p>
+    <div class="publication-actions" aria-label="Conference proceedings">
+        <a class="publication-link primary" href="https://doi.org/10.1007/978-3-032-39685-3">Springer Proceedings · Open Access</a>
+        <a class="publication-link secondary" href="https://doi.org/10.25442/hku.29265815">HKU Companion Proceedings · Volume I</a>
+        <a class="publication-link secondary" href="https://doi.org/10.25442/hku.29364860">HKU Companion Proceedings · Volume II</a>
+    </div>
+    <p>This is the archived programme for 2–4 July 2025. Programme titles and author lists reflect the original submissions; the linked publications contain the final versions. Substantially revised titles are noted below.</p>
     
 {components['day_filters']}
 
@@ -405,6 +411,16 @@ document.addEventListener('DOMContentLoaded', function() {{
                 }}
             }});
         }}
+
+        // Dimmed papers remain visible for context, but their links should not
+        // interrupt keyboard navigation through the selected papers.
+        paperRows.forEach(row => {{
+            const excluded = row.classList.contains('hidden') || row.classList.contains('day-hidden');
+            row.querySelectorAll('a').forEach(link => {{
+                if (excluded) link.setAttribute('tabindex', '-1');
+                else link.removeAttribute('tabindex');
+            }});
+        }});
     }}
     
     // Day filter event listeners
@@ -413,8 +429,12 @@ document.addEventListener('DOMContentLoaded', function() {{
             const selectedDay = this.getAttribute('data-day');
             
             // Update active day filter
-            dayFilterTags.forEach(t => t.classList.remove('active'));
+            dayFilterTags.forEach(t => {{
+                t.classList.remove('active');
+                t.setAttribute('aria-pressed', 'false');
+            }});
             this.classList.add('active');
+            this.setAttribute('aria-pressed', 'true');
             
             currentDay = selectedDay;
             applyFilters();
@@ -427,8 +447,12 @@ document.addEventListener('DOMContentLoaded', function() {{
             const selectedTopic = this.getAttribute('data-topic');
             
             // Update active topic filter
-            filterTags.forEach(t => t.classList.remove('active'));
+            filterTags.forEach(t => {{
+                t.classList.remove('active');
+                t.setAttribute('aria-pressed', 'false');
+            }});
             this.classList.add('active');
+            this.setAttribute('aria-pressed', 'true');
             
             currentTopic = selectedTopic;
             applyFilters();
@@ -450,9 +474,14 @@ document.addEventListener('DOMContentLoaded', function() {{
     
     return output_qmd
 
-# Usage
 if __name__ == "__main__":
-    # Replace with your actual Excel file path
-    excel_file = "cf25dat.xlsx"  # Update this path
-    qmd_file = generate_conference_qmd(excel_file)
+    script_dir = Path(__file__).resolve().parent
+    parser = argparse.ArgumentParser(description='Regenerate the technical programme and its archived source copy.')
+    parser.add_argument('--input', type=Path, default=script_dir / 'cf25dat.xlsx')
+    parser.add_argument('--output', type=Path, help='Write only this output; by default update both programme QMD copies.')
+    args = parser.parse_args()
+    output = args.output or script_dir.parents[1] / 'conference_papers.qmd'
+    qmd_file = generate_conference_qmd(args.input, output)
+    if not args.output:
+        (script_dir / 'conference_papers.qmd').write_text(output.read_text(encoding='utf-8'), encoding='utf-8')
     print(f"\nTo render: quarto render {qmd_file}")

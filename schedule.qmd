@@ -50,9 +50,9 @@ format:
 
 <!-- # Schedule -->
 
-We look forward to welcoming you in Hong Kong on **Tuesday night, 1 July 2025**! The programme below outlines the core conference activities, including **keynotes, paper sessions**, and our experimental **Catalytic Interfaces** track.
+This page records the CAAD Futures 2025 programme, including **keynotes, paper sessions**, the **Catalytic Interfaces** track, and social events. Welcome drinks took place on **Tuesday, 1 July 2025**, ahead of the conference on **2–4 July**.
 
-_Note: This schedule is tentative and may be updated. Social event details (tours, Shenzhen day trip, Junk Boat Party) will be announced soon. Tickets for these will be sold separately._
+For paper details and published DOI links, see the [Technical Programme](conference_papers.qmd).
 
 ---
 
@@ -202,5 +202,3 @@ _Note: This schedule is tentative and may be updated. Social event details (tour
 - **08:30 – 19:30**: [Junk Boat](event_details.qmd#JunkBoatSaiKung)  
 
 ---
-
-_Note again: This schedule is tentative and subject to change._  

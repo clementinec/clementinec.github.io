@@ -2,6 +2,9 @@ import pandas as pd
 import numpy as np
 from collections import defaultdict, Counter
 from datetime import datetime
+from html import escape
+from pathlib import Path
+import json
 import re
 
 sessiontimemap={'CI': '2025-07-04 15:10 - 17:10',
@@ -90,7 +93,7 @@ datemap={'CI': '2025-07-04',
 'S-S5': '2025-07-04'}
 
 class ConferenceHTMLGenerator:
-    def __init__(self, df):
+    def __init__(self, df, publication_file=None):
         """
         Initialize with a DataFrame containing columns: ID, Title, Authors, Final Topic, Session, Date, Time
         """
@@ -109,6 +112,35 @@ class ConferenceHTMLGenerator:
         # Clean up the data
         self.df = self.df.dropna(subset=['Final Topic'])  # Remove NaN topics
         self.df = self.df[self.df['Final Topic'] != 'NaN']  # Remove string 'NaN'
+
+        # Publication records are keyed by original submission ID, not row order
+        # or Springer chapter number. Fail rather than emit incomplete DOI links.
+        publication_path = Path(publication_file) if publication_file else Path(__file__).with_name('publication_records.json')
+        publication_data = json.loads(publication_path.read_text(encoding='utf-8'))
+        self.publications = publication_data['papers']
+        self.df['ID'] = self.df['ID'].astype(int)
+        programme_ids = self.df['ID'].astype(str).tolist()
+        if len(programme_ids) != len(set(programme_ids)):
+            raise ValueError('Duplicate submission IDs in the programme')
+        if set(programme_ids) != set(self.publications):
+            missing = set(programme_ids) - set(self.publications)
+            extra = set(self.publications) - set(programme_ids)
+            raise ValueError(f'Publication coverage differs from programme: missing={missing}, extra={extra}')
+        dois = [record['doi'] for record in self.publications.values()]
+        if len(dois) != len(set(dois)):
+            raise ValueError('A publication DOI is assigned to multiple submissions')
+        for paper_id, record in self.publications.items():
+            if record['venue'] not in {'Springer', 'HKU'} or not re.fullmatch(r'10\.\d{4,9}/[^\s<>"\']+', record['doi']):
+                raise ValueError(f'Invalid publication record for submission {paper_id}')
+
+        # The final schedule corrected two crossed titles/times. Authors and
+        # abstracts in the workbook already belong to the correct IDs.
+        for paper_id, fields in publication_data.get('programme_overrides', {}).items():
+            if paper_id not in self.publications:
+                raise ValueError(f'Unknown submission ID in programme overrides: {paper_id}')
+            for field, value in fields.items():
+                self.df.loc[self.df['ID'] == int(paper_id), field] = value
+        self.df = self.df.sort_values(['Date', 'Time'], kind='stable')
         
         # Parse multiple topics if they exist (assume semicolon separated)
         self.df['topic_list'] = self.df['Final Topic'].apply(self._parse_topics)
@@ -328,7 +360,8 @@ class ConferenceHTMLGenerator:
                 'session': paper['Session'],
                 'abstract': paper.get('Abstract', 'No abstract available'),
                 'timestamp': timestamp,
-                'date': datemap.get(paper['Session'], '')
+                'date': datemap.get(paper['Session'], ''),
+                'publication': self.publications[str(paper['ID'])]
             })
         
         return dict(sessions)
@@ -336,11 +369,11 @@ class ConferenceHTMLGenerator:
     def generate_day_filter_html(self):
         """Generate HTML for day-based filter buttons"""
         html = '    <div class="day-filters">\n'
-        html += '        <div class="day-filter-tag all active" data-day="all">ALL DAYS</div>\n'
+        html += '        <button type="button" class="day-filter-tag all active" data-day="all" aria-pressed="true">ALL DAYS</button>\n'
         
         # Add day-based filters
         for date_str, formatted_date in self.days:
-            html += f'        <div class="day-filter-tag" data-day="{date_str}">{formatted_date}</div>\n'
+            html += f'        <button type="button" class="day-filter-tag" data-day="{date_str}" aria-pressed="false">{formatted_date}</button>\n'
         
         html += '    </div>\n'
         return html
@@ -348,7 +381,7 @@ class ConferenceHTMLGenerator:
     def generate_filter_buttons_html(self):
         """Generate HTML for filter buttons - using Final Topics as filters with gray colors"""
         html = '    <div class="filters">\n'
-        html += '        <div class="filter-tag all active" data-topic="all">ALL TOPICS</div>\n'
+        html += '        <button type="button" class="filter-tag all active" data-topic="all" aria-pressed="true">ALL TOPICS</button>\n'
         
         # Generate gray shades for topics
         gray_shades = [
@@ -363,7 +396,7 @@ class ConferenceHTMLGenerator:
         for i, topic in enumerate(self.topics):
             css_class = self._get_css_class_name(topic)
             color = gray_shades[i % len(gray_shades)]
-            html += f'        <div class="filter-tag {css_class}" data-topic="{topic}" style="background-color: {color}; color: black;">{topic}</div>\n'
+            html += f'        <button type="button" class="filter-tag {css_class}" data-topic="{escape(topic, quote=True)}" aria-pressed="false" style="background-color: {color}; color: black;">{escape(topic)}</button>\n'
         
         html += '    </div>\n'
         return html
@@ -413,12 +446,13 @@ class ConferenceHTMLGenerator:
                         color = self.topic_colors.get(topic, '#6c757d')
                         topic_badges += f'<span class="topic-badge" style="background-color: {color};">{topic}</span>'
                 
-                # Add session badge for all papers with "coming soon" hover
-                session_badge = ''
-                if paper.get('session'):
-                    session_color = self.session_colors.get(paper['session'], '#6c757d')
-                    session_badge = f'<span class="session-badge" style="background-color: {session_color}; color: white; margin-left: 5px;" title="Coming soon">DOI</span>'
-                    # session_badge = f'<a class="session-badge" style="background-color: {session_color}; color: white; margin-left: 5px; text-decoration: none;" href="{paper.get("doiurl", "#")}" target="_blank">DOI</a>'
+                publication = paper['publication']
+                doi_label = f"{publication['venue']} DOI"
+                link_label = escape(f"{doi_label} for paper {paper['id']}: {publication['published_title']}", quote=True)
+                session_badge = f'<a class="session-badge publication-doi" href="https://doi.org/{publication["doi"]}" aria-label="{link_label}">{doi_label}</a>'
+                published_title_html = ''
+                if publication.get('show_published_title'):
+                    published_title_html = f'\n                    <div class="paper-published-title">Published as: {escape(publication["published_title"])}</div>'
                 # Add presentation type badge based on session code
                 presentation_badge = ''
                 if paper.get('session'):
@@ -438,7 +472,7 @@ class ConferenceHTMLGenerator:
                 html += f'''            <div class="paper-row" data-topics="{paper['topics_str']}" data-session="{paper.get('session', '')}" data-paper-date="{paper.get('date', '')}">
                 <div class="paper-id">{paper['id']}</div>
                 <div class="paper-content">
-                    <div class="paper-title">{paper['title']}</div>
+                    <div class="paper-title">{paper['title']}</div>{published_title_html}
                     <div class="paper-meta">
                         <div class="author-tag">{paper['authors']}</div>'''
                 
@@ -529,27 +563,43 @@ class ConferenceHTMLGenerator:
     padding: 2px 6px;
     border-radius: 3px;
     margin-left: 5px;
-    cursor: help;
+    cursor: pointer;
 }
 
-/* Session badge hover tooltip */
-.session-badge[title]:hover::after {
-    content: attr(title);
-    position: absolute;
-    background: #333;
+.publication-doi {
+    display: inline-block;
+    background-color: #495057;
     color: white;
-    padding: 5px 8px;
-    border-radius: 4px;
-    font-size: 0.8rem;
+    padding: 5px 9px;
+    text-decoration: none;
     white-space: nowrap;
-    z-index: 1000;
-    margin-top: 25px;
-    margin-left: -20px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
 }
 
-.session-badge[title]:hover {
-    position: relative;
+.publication-doi:hover, .publication-doi:focus-visible {
+    color: white;
+    text-decoration: underline;
+    background-color: #B22222;
+}
+
+.publication-doi:focus-visible, .day-filter-tag:focus-visible, .filter-tag:focus-visible {
+    outline: 3px solid #B22222;
+    outline-offset: 3px;
+}
+
+.paper-row:hover .publication-doi:focus-visible {
+    outline-color: white;
+}
+
+.paper-published-title {
+    margin: 0 0 9px;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: #555;
+    overflow-wrap: anywhere;
+}
+
+.paper-row:hover .paper-published-title {
+    color: #eee;
 }
 
 /* Session filter buttons hover effect - turn red like Chinese seals */
