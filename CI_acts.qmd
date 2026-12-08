@@ -1,5 +1,7 @@
 ---
 title: "Planned Activities of Catalytic Interfaces"
+aliases:
+  - CI_activities.html
 format:
   html:
     toc: false
